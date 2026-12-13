@@ -1,0 +1,2340 @@
+{
+  "schema": 1,
+  "references_sha256": "e87b9d491cc9fb31a0dae22e6a2b89ca83d3802508ba03c606f03d93fdd3c9a0",
+  "bibliography_inputs": {
+    "references.yaml": "e87b9d491cc9fb31a0dae22e6a2b89ca83d3802508ba03c606f03d93fdd3c9a0"
+  },
+  "entries": [
+    {
+      "id": "anderson1972",
+      "doi": null,
+      "outcome": "unverified",
+      "compared_fields": {},
+      "registry": null,
+      "fetched_at": "2026-12-13T12:22:13.043335+00:00",
+      "record_sha256": null,
+      "suggestions": [
+        {
+          "DOI": "10.21236/ad0772806",
+          "title": [
+            "Computer Security Technology Planning Study. Volume 2"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.1080/03081067208717038",
+          "title": [
+            "Bus scheduling: an interactive computer method"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.1016/s0065-2458(08)60506-9",
+          "title": [
+            "Information Security in a Multi-User Computer Environment"
+          ],
+          "registry": "Crossref"
+        }
+      ],
+      "message": "no DOI; identity reviewed by the referee",
+      "unverified_reason": "no_doi"
+    },
+    {
+      "id": "anderson2001",
+      "doi": "10.1109/ACSAC.2001.991552",
+      "outcome": "unverified",
+      "compared_fields": {
+        "title": {
+          "reference": "Why information security is hard: an economic perspective",
+          "registry": [
+            "Why information security is hard - an economic perspective"
+          ],
+          "registry_subtitle": [],
+          "similarity": 1.0,
+          "match": true
+        },
+        "author": {
+          "reference": "anderson",
+          "registry": "anderson",
+          "match": true
+        },
+        "year": {
+          "reference": [
+            2001
+          ],
+          "registry": [],
+          "match": false
+        },
+        "container-title": {
+          "reference": "Seventeenth Annual Computer Security Applications Conference",
+          "registry": [
+            "Seventeenth Annual Computer Security Applications Conference"
+          ],
+          "match": true
+        },
+        "volume": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        },
+        "issue": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        },
+        "page": {
+          "reference": "358-365",
+          "registry": "358-365",
+          "match": true
+        }
+      },
+      "registry": "Crossref",
+      "fetched_at": "2026-12-13T12:22:16.231385+00:00",
+      "record_sha256": "0cc2b3da42dcc6eda8d4862bb312a1288e0e730683acb3693153288b8afea090",
+      "suggestions": [
+        {
+          "DOI": "10.1109/acsac.2001.991552",
+          "title": [
+            "Why information security is hard - an economic perspective"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.2139/ssrn.7485518",
+          "title": [
+            "Why Disinformation against Brands is Hard: An Economic Perspective"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.9783/9780812290516.30",
+          "title": [
+            "2. Learning To Manage Food Security: A Policy Perspective"
+          ],
+          "registry": "Crossref"
+        }
+      ],
+      "message": "unverified: identity comparison lacks a title, first author or publication year; rerun papers refs --verify --refresh",
+      "unverified_reason": "registry_unverified"
+    },
+    {
+      "id": "anderson2006",
+      "doi": "10.1126/science.1130992",
+      "outcome": "verified",
+      "compared_fields": {
+        "title": {
+          "reference": "The Economics of Information Security",
+          "registry": [
+            "The Economics of Information Security"
+          ],
+          "registry_subtitle": [],
+          "similarity": 1.0,
+          "match": true
+        },
+        "author": {
+          "reference": "anderson",
+          "registry": "anderson",
+          "match": true
+        },
+        "year": {
+          "reference": [
+            2006
+          ],
+          "registry": [
+            2006,
+            2006,
+            2006
+          ],
+          "match": true
+        },
+        "container-title": {
+          "reference": "Science",
+          "registry": [
+            "Science"
+          ],
+          "match": true
+        },
+        "volume": {
+          "reference": "314",
+          "registry": "314",
+          "match": true
+        },
+        "issue": {
+          "reference": "5799",
+          "registry": "5799",
+          "match": true
+        },
+        "page": {
+          "reference": "610-613",
+          "registry": "610-613",
+          "match": true
+        }
+      },
+      "registry": "Crossref",
+      "fetched_at": "2026-12-13T12:22:16.848178+00:00",
+      "record_sha256": "18ffb61129ab1ea7ebdac7a819bcffd833851edd9dde6a17c6abd255bef70e3c",
+      "suggestions": [],
+      "message": "identity matches"
+    },
+    {
+      "id": "angel2020",
+      "doi": "10.1109/SP40000.2020.00065",
+      "outcome": "verified",
+      "compared_fields": {
+        "title": {
+          "reference": "Private resource allocators and their applications",
+          "registry": [
+            "Private resource allocators and their applications"
+          ],
+          "registry_subtitle": [],
+          "similarity": 1.0,
+          "match": true
+        },
+        "author": {
+          "reference": "angel",
+          "registry": "angel",
+          "match": true
+        },
+        "year": {
+          "reference": [
+            2020
+          ],
+          "registry": [
+            2020,
+            2020,
+            2020
+          ],
+          "match": true
+        },
+        "container-title": {
+          "reference": "2020 IEEE Symposium on Security and Privacy (SP)",
+          "registry": [
+            "2020 IEEE Symposium on Security and Privacy (SP)"
+          ],
+          "match": true
+        },
+        "volume": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        },
+        "issue": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        },
+        "page": {
+          "reference": "372-391",
+          "registry": "372-391",
+          "match": true
+        }
+      },
+      "registry": "Crossref",
+      "fetched_at": "2026-12-13T12:22:17.491365+00:00",
+      "record_sha256": "ba85b35f14ebf5d81aebf2408ec33585eeb8a29d7304b95d2d51a1d502f31c9c",
+      "suggestions": [],
+      "message": "identity matches"
+    },
+    {
+      "id": "banga1999",
+      "doi": null,
+      "outcome": "unverified",
+      "compared_fields": {},
+      "registry": null,
+      "fetched_at": "2026-12-13T12:22:19.313360+00:00",
+      "record_sha256": null,
+      "suggestions": [
+        {
+          "DOI": "10.1023/a:1019188531950",
+          "title": [
+            "Heavy traffic resource pooling in parallel‐server systems"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.4102/sajhrm.v23i0.2741",
+          "title": [
+            "Implementation of sustainability in human resource management: A literature review"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.1145/301453.301567",
+          "title": [
+            "Hierarchical resource management for Web server clusters with dynamic content"
+          ],
+          "registry": "Crossref"
+        }
+      ],
+      "message": "no DOI; identity reviewed by the referee",
+      "unverified_reason": "no_doi"
+    },
+    {
+      "id": "berut2012",
+      "doi": "10.1038/nature10872",
+      "outcome": "verified",
+      "compared_fields": {
+        "title": {
+          "reference": "Experimental verification of Landauer's principle linking information and thermodynamics",
+          "registry": [
+            "Experimental verification of Landauer’s principle linking information and thermodynamics"
+          ],
+          "registry_subtitle": [],
+          "similarity": 1.0,
+          "match": true
+        },
+        "author": {
+          "reference": "berut",
+          "registry": "berut",
+          "match": true
+        },
+        "year": {
+          "reference": [
+            2012
+          ],
+          "registry": [
+            2012,
+            2012,
+            2012,
+            2012
+          ],
+          "match": true
+        },
+        "container-title": {
+          "reference": "Nature",
+          "registry": [
+            "Nature"
+          ],
+          "match": true
+        },
+        "volume": {
+          "reference": "483",
+          "registry": "483",
+          "match": true
+        },
+        "issue": {
+          "reference": "7388",
+          "registry": "7388",
+          "match": true
+        },
+        "page": {
+          "reference": "187-189",
+          "registry": "187-189",
+          "match": true
+        }
+      },
+      "registry": "Crossref",
+      "fetched_at": "2026-12-13T12:22:19.876216+00:00",
+      "record_sha256": "1dcfc311c20b9ec6f4c6f0f128176736804fe86e232a72393d36f634ec19f00c",
+      "suggestions": [],
+      "message": "identity matches"
+    },
+    {
+      "id": "bls2025",
+      "doi": null,
+      "outcome": "unverified",
+      "compared_fields": {},
+      "registry": null,
+      "fetched_at": "2026-12-13T12:22:21.345674+00:00",
+      "record_sha256": null,
+      "suggestions": [
+        {
+          "DOI": "10.21916/mlr.2017.25",
+          "title": [
+            "Benchmarking the Current Employment Statistics national estimates"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.2307/1924501",
+          "title": [
+            "Union-Nonunion Wage Gaps and Wage Gains: New Estimates From an Industry Cross-Section"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.32614/cran.package.oews2020",
+          "title": [
+            "oews2020: May 2020 Occupational Employment and Wage Statistics"
+          ],
+          "registry": "Crossref"
+        }
+      ],
+      "message": "no DOI; identity reviewed by the referee",
+      "unverified_reason": "no_doi"
+    },
+    {
+      "id": "clarkson2010",
+      "doi": "10.3233/JCS-2009-0393",
+      "outcome": "verified",
+      "compared_fields": {
+        "title": {
+          "reference": "Hyperproperties",
+          "registry": [
+            "Hyperproperties"
+          ],
+          "registry_subtitle": [],
+          "similarity": 1.0,
+          "match": true
+        },
+        "author": {
+          "reference": "clarkson",
+          "registry": "clarkson",
+          "match": true
+        },
+        "year": {
+          "reference": [
+            2010
+          ],
+          "registry": [
+            2010,
+            2010,
+            2010
+          ],
+          "match": true
+        },
+        "container-title": {
+          "reference": "Journal of Computer Security",
+          "registry": [
+            "Journal of Computer Security"
+          ],
+          "match": true
+        },
+        "volume": {
+          "reference": "18",
+          "registry": "18",
+          "match": true
+        },
+        "issue": {
+          "reference": "6",
+          "registry": "6",
+          "match": true
+        },
+        "page": {
+          "reference": "1157-1210",
+          "registry": "1157-1210",
+          "match": true
+        }
+      },
+      "registry": "Crossref",
+      "fetched_at": "2026-12-13T12:22:21.893571+00:00",
+      "record_sha256": "41348ee97baa26b2de2887fc3645ec45d892c861c95d062507eaf82b7d7aac02",
+      "suggestions": [],
+      "message": "identity matches"
+    },
+    {
+      "id": "dobkin1979",
+      "doi": "10.1145/320064.320068",
+      "outcome": "verified",
+      "compared_fields": {
+        "title": {
+          "reference": "Secure databases: protection against user influence",
+          "registry": [
+            "Secure databases"
+          ],
+          "registry_subtitle": [
+            "protection against user influence"
+          ],
+          "similarity": 1.0,
+          "match": true
+        },
+        "author": {
+          "reference": "dobkin",
+          "registry": "dobkin",
+          "match": true
+        },
+        "year": {
+          "reference": [
+            1979
+          ],
+          "registry": [
+            1979,
+            1979,
+            1979,
+            1979
+          ],
+          "match": true
+        },
+        "container-title": {
+          "reference": "ACM Transactions on Database Systems",
+          "registry": [
+            "ACM Transactions on Database Systems"
+          ],
+          "match": true
+        },
+        "volume": {
+          "reference": "4",
+          "registry": "4",
+          "match": true
+        },
+        "issue": {
+          "reference": "1",
+          "registry": "1",
+          "match": true
+        },
+        "page": {
+          "reference": "97-106",
+          "registry": "97-106",
+          "match": true
+        }
+      },
+      "registry": "Crossref",
+      "fetched_at": "2026-12-13T12:22:22.439435+00:00",
+      "record_sha256": "96fd04f9705c73d3e2e3acc580c4dd45750e11380002faceb654c313322ddb7b",
+      "suggestions": [],
+      "message": "identity matches"
+    },
+    {
+      "id": "ge2019",
+      "doi": "10.1145/3302424.3303976",
+      "outcome": "verified",
+      "compared_fields": {
+        "title": {
+          "reference": "Time Protection: The Missing OS Abstraction",
+          "registry": [
+            "Time Protection"
+          ],
+          "registry_subtitle": [
+            "The Missing OS Abstraction"
+          ],
+          "similarity": 1.0,
+          "match": true
+        },
+        "author": {
+          "reference": "ge",
+          "registry": "ge",
+          "match": true
+        },
+        "year": {
+          "reference": [
+            2019
+          ],
+          "registry": [
+            2019,
+            2019,
+            2019,
+            2019
+          ],
+          "match": true
+        },
+        "container-title": {
+          "reference": "Proceedings of the Fourteenth EuroSys Conference 2019",
+          "registry": [
+            "Proceedings of the Fourteenth EuroSys Conference 2019"
+          ],
+          "match": true
+        },
+        "volume": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        },
+        "issue": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        },
+        "page": {
+          "reference": "1-17",
+          "registry": "1-17",
+          "match": true
+        }
+      },
+      "registry": "Crossref",
+      "fetched_at": "2026-12-13T12:22:23.137514+00:00",
+      "record_sha256": "a2a7da05fc0be6caf87594765a6f3af218d9e2257e1c47ee69a8561bbd0ffe7c",
+      "suggestions": [],
+      "message": "identity matches"
+    },
+    {
+      "id": "goguen1982",
+      "doi": "10.1109/SP.1982.10014",
+      "outcome": "advisory",
+      "compared_fields": {
+        "title": {
+          "reference": "Security Policies and Security Models",
+          "registry": [
+            "Security Policies and Security Models"
+          ],
+          "registry_subtitle": [],
+          "similarity": 1.0,
+          "match": true
+        },
+        "author": {
+          "reference": "goguen",
+          "registry": "goguen",
+          "match": true
+        },
+        "year": {
+          "reference": [
+            1982
+          ],
+          "registry": [
+            1982,
+            1982,
+            1982
+          ],
+          "match": true
+        },
+        "container-title": {
+          "reference": "1982 IEEE Symposium on Security and Privacy",
+          "registry": [
+            "1982 IEEE Symposium on Security and Privacy"
+          ],
+          "match": true
+        },
+        "volume": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        },
+        "issue": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        },
+        "page": {
+          "reference": "11-20",
+          "registry": "11-11",
+          "match": false
+        }
+      },
+      "registry": "Crossref",
+      "fetched_at": "2026-12-13T12:22:23.717408+00:00",
+      "record_sha256": "6279bdbd211117d638c31ec8ddf1b70790d3e5f44552abf2e1ac3b24e48ee89b",
+      "suggestions": [],
+      "message": "different fields: page"
+    },
+    {
+      "id": "hardy1988",
+      "doi": "10.1145/54289.871709",
+      "outcome": "verified",
+      "compared_fields": {
+        "title": {
+          "reference": "The Confused Deputy (or why capabilities might have been invented)",
+          "registry": [
+            "The Confused Deputy"
+          ],
+          "registry_subtitle": [
+            "(or why capabilities might have been invented)"
+          ],
+          "similarity": 1.0,
+          "match": true
+        },
+        "author": {
+          "reference": "hardy",
+          "registry": "hardy",
+          "match": true
+        },
+        "year": {
+          "reference": [
+            1988
+          ],
+          "registry": [
+            1988,
+            1988,
+            1988,
+            1988
+          ],
+          "match": true
+        },
+        "container-title": {
+          "reference": "ACM SIGOPS Operating Systems Review",
+          "registry": [
+            "ACM SIGOPS Operating Systems Review"
+          ],
+          "match": true
+        },
+        "volume": {
+          "reference": "22",
+          "registry": "22",
+          "match": true
+        },
+        "issue": {
+          "reference": "4",
+          "registry": "4",
+          "match": true
+        },
+        "page": {
+          "reference": "36-38",
+          "registry": "36-38",
+          "match": true
+        }
+      },
+      "registry": "Crossref",
+      "fetched_at": "2026-12-13T12:22:26.081864+00:00",
+      "record_sha256": "057435fd8aea07a127cfdc8ca0386d264d6cbab60e6d65b18e9e7f26e2da7e9b",
+      "suggestions": [],
+      "message": "identity matches"
+    },
+    {
+      "id": "hoang2024",
+      "doi": "10.1109/ICRA57147.2024.10611522",
+      "outcome": "verified",
+      "compared_fields": {
+        "title": {
+          "reference": "Autonomous Overhead Powerline Recharging for Uninterrupted Drone Operations",
+          "registry": [
+            "Autonomous Overhead Powerline Recharging for Uninterrupted Drone Operations"
+          ],
+          "registry_subtitle": [],
+          "similarity": 1.0,
+          "match": true
+        },
+        "author": {
+          "reference": "hoang",
+          "registry": "hoang",
+          "match": true
+        },
+        "year": {
+          "reference": [
+            2024
+          ],
+          "registry": [
+            2024,
+            2024,
+            2024
+          ],
+          "match": true
+        },
+        "container-title": {
+          "reference": "2024 IEEE International Conference on Robotics and Automation (ICRA)",
+          "registry": [
+            "2024 IEEE International Conference on Robotics and Automation (ICRA)"
+          ],
+          "match": true
+        },
+        "volume": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        },
+        "issue": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        },
+        "page": {
+          "reference": "13551-13557",
+          "registry": "13551-13557",
+          "match": true
+        }
+      },
+      "registry": "Crossref",
+      "fetched_at": "2026-12-13T12:22:26.689713+00:00",
+      "record_sha256": "cd0fb7cf7c6ddab64cd677487a427613be36c7dc2c3c17db0d430fbb1629e5ce",
+      "suggestions": [],
+      "message": "identity matches"
+    },
+    {
+      "id": "karger1974",
+      "doi": null,
+      "outcome": "unverified",
+      "compared_fields": {},
+      "registry": null,
+      "fetched_at": "2026-12-13T12:22:27.562868+00:00",
+      "record_sha256": null,
+      "suggestions": [
+        {
+          "DOI": "10.1109/csac.2002.1176286",
+          "title": [
+            "Multics security evaluation: vulnerability analysis"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.1109/csac.2002.1176285",
+          "title": [
+            "Thirty years later: lessons from the Multics security evaluation"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.21236/ad0782658",
+          "title": [
+            "An Enciphering Module for MULTICS"
+          ],
+          "registry": "Crossref"
+        }
+      ],
+      "message": "no DOI; identity reviewed by the referee",
+      "unverified_reason": "no_doi"
+    },
+    {
+      "id": "karger1990",
+      "doi": "10.1109/RISP.1990.63834",
+      "outcome": "verified",
+      "compared_fields": {
+        "title": {
+          "reference": "A VMM security kernel for the VAX architecture",
+          "registry": [
+            "A VMM security kernel for the VAX architecture"
+          ],
+          "registry_subtitle": [],
+          "similarity": 1.0,
+          "match": true
+        },
+        "author": {
+          "reference": "karger",
+          "registry": "karger",
+          "match": true
+        },
+        "year": {
+          "reference": [
+            1990
+          ],
+          "registry": [
+            1990,
+            1990,
+            1990
+          ],
+          "match": true
+        },
+        "container-title": {
+          "reference": "Proceedings. 1990 IEEE Computer Society Symposium on Research in Security and Privacy",
+          "registry": [
+            "Proceedings. 1990 IEEE Computer Society Symposium on Research in Security and Privacy"
+          ],
+          "match": true
+        },
+        "volume": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        },
+        "issue": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        },
+        "page": {
+          "reference": "2-19",
+          "registry": "2-19",
+          "match": true
+        }
+      },
+      "registry": "Crossref",
+      "fetched_at": "2026-12-13T12:22:28.144379+00:00",
+      "record_sha256": "369c39964e11d2d866ef20f95bd3c6fb5822db124d296f3ea943bfd17d212a07",
+      "suggestions": [],
+      "message": "identity matches"
+    },
+    {
+      "id": "karger1991",
+      "doi": "10.1109/32.106971",
+      "outcome": "verified",
+      "compared_fields": {
+        "title": {
+          "reference": "A retrospective on the VAX VMM security kernel",
+          "registry": [
+            "A retrospective on the VAX VMM security kernel"
+          ],
+          "registry_subtitle": [],
+          "similarity": 1.0,
+          "match": true
+        },
+        "author": {
+          "reference": "karger",
+          "registry": "karger",
+          "match": true
+        },
+        "year": {
+          "reference": [
+            1991
+          ],
+          "registry": [
+            1991,
+            1991,
+            1991
+          ],
+          "match": true
+        },
+        "container-title": {
+          "reference": "IEEE Transactions on Software Engineering",
+          "registry": [
+            "IEEE Transactions on Software Engineering"
+          ],
+          "match": true
+        },
+        "volume": {
+          "reference": "17",
+          "registry": "17",
+          "match": true
+        },
+        "issue": {
+          "reference": "11",
+          "registry": "11",
+          "match": true
+        },
+        "page": {
+          "reference": "1147-1165",
+          "registry": "1147-1165",
+          "match": true
+        }
+      },
+      "registry": "Crossref",
+      "fetched_at": "2026-12-13T12:22:28.713173+00:00",
+      "record_sha256": "1c79119b4b3ff382a1b4da2488a8f1d72d37079f1e08a0bb76a17b2e8caf7806",
+      "suggestions": [],
+      "message": "identity matches"
+    },
+    {
+      "id": "karger2002",
+      "doi": "10.1109/CSAC.2002.1176285",
+      "outcome": "unverified",
+      "compared_fields": {
+        "title": {
+          "reference": "Thirty years later: lessons from the Multics security evaluation",
+          "registry": [
+            "Thirty years later: lessons from the Multics security evaluation"
+          ],
+          "registry_subtitle": [],
+          "similarity": 1.0,
+          "match": true
+        },
+        "author": {
+          "reference": "karger",
+          "registry": "karger",
+          "match": true
+        },
+        "year": {
+          "reference": [
+            2002
+          ],
+          "registry": [],
+          "match": false
+        },
+        "container-title": {
+          "reference": "18th Annual Computer Security Applications Conference, 2002. Proceedings.",
+          "registry": [
+            "18th Annual Computer Security Applications Conference, 2002. Proceedings."
+          ],
+          "match": true
+        },
+        "volume": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        },
+        "issue": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        },
+        "page": {
+          "reference": "119-126",
+          "registry": "119-126",
+          "match": true
+        }
+      },
+      "registry": "Crossref",
+      "fetched_at": "2026-12-13T12:22:30.239351+00:00",
+      "record_sha256": "c1d15f9b345ee48fbdfe9a22645fbcb5a2e88b950286de07e47a59697e7a9438",
+      "suggestions": [
+        {
+          "DOI": "10.1109/csac.2002.1176285",
+          "title": [
+            "Thirty years later: lessons from the Multics security evaluation"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.1109/csac.2002.1176286",
+          "title": [
+            "Multics security evaluation: vulnerability analysis"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.1163/2468-1733_shafr_sim160160003",
+          "title": [
+            "National Security Advice to U.S. Presidents: Some Lessons from Thirty Years"
+          ],
+          "registry": "Crossref"
+        }
+      ],
+      "message": "unverified: identity comparison lacks a title, first author or publication year; rerun papers refs --verify --refresh",
+      "unverified_reason": "registry_unverified"
+    },
+    {
+      "id": "kawamoto2017",
+      "doi": "10.23638/LMCS-13(3:11)2017",
+      "outcome": "advisory",
+      "compared_fields": {
+        "title": {
+          "reference": "On the Compositionality of Quantitative Information Flow",
+          "registry": [
+            "On the Compositionality of Quantitative Information Flow"
+          ],
+          "registry_subtitle": [],
+          "similarity": 1.0,
+          "match": true
+        },
+        "author": {
+          "reference": "kawamoto",
+          "registry": "kawamoto",
+          "match": true
+        },
+        "year": {
+          "reference": [
+            2017
+          ],
+          "registry": [
+            2017,
+            2017,
+            2017
+          ],
+          "match": true
+        },
+        "container-title": {
+          "reference": "Logical Methods in Computer Science",
+          "registry": [
+            "Logical Methods in Computer Science"
+          ],
+          "match": true
+        },
+        "volume": {
+          "reference": "13",
+          "registry": "Volume 13, Issue 3",
+          "match": false
+        },
+        "issue": {
+          "reference": "3",
+          "registry": null,
+          "match": false
+        },
+        "page": {
+          "reference": "1-31",
+          "registry": null,
+          "match": false
+        }
+      },
+      "registry": "Crossref",
+      "fetched_at": "2026-12-13T12:22:30.905219+00:00",
+      "record_sha256": "6da51f6dc8d9d6163cdedc9dd9ed0faeaf2319c340127b6550134645c58c2d41",
+      "suggestions": [],
+      "message": "different fields: volume, issue, page"
+    },
+    {
+      "id": "klein2009",
+      "doi": "10.1145/1629575.1629596",
+      "outcome": "verified",
+      "compared_fields": {
+        "title": {
+          "reference": "seL4: formal verification of an OS kernel",
+          "registry": [
+            "seL4"
+          ],
+          "registry_subtitle": [
+            "formal verification of an OS kernel"
+          ],
+          "similarity": 1.0,
+          "match": true
+        },
+        "author": {
+          "reference": "klein",
+          "registry": "klein",
+          "match": true
+        },
+        "year": {
+          "reference": [
+            2009
+          ],
+          "registry": [
+            2009,
+            2009,
+            2009,
+            2009
+          ],
+          "match": true
+        },
+        "container-title": {
+          "reference": "Proceedings of the ACM SIGOPS 22nd Symposium on Operating Systems Principles",
+          "registry": [
+            "Proceedings of the ACM SIGOPS 22nd symposium on Operating systems principles"
+          ],
+          "match": true
+        },
+        "volume": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        },
+        "issue": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        },
+        "page": {
+          "reference": "207-220",
+          "registry": "207-220",
+          "match": true
+        }
+      },
+      "registry": "Crossref",
+      "fetched_at": "2026-12-13T12:22:31.637686+00:00",
+      "record_sha256": "18bc164fa647ee71025d1774edc18ee92bac50396d5fae4cd146edc91b363633",
+      "suggestions": [],
+      "message": "identity matches"
+    },
+    {
+      "id": "kocher1996",
+      "doi": "10.1007/3-540-68697-5_9",
+      "outcome": "advisory",
+      "compared_fields": {
+        "title": {
+          "reference": "Timing Attacks on Implementations of Diffie-Hellman, RSA, DSS, and Other Systems",
+          "registry": [
+            "Timing Attacks on Implementations of Diffie-Hellman, RSA, DSS, and Other Systems"
+          ],
+          "registry_subtitle": [],
+          "similarity": 1.0,
+          "match": true
+        },
+        "author": {
+          "reference": "kocher",
+          "registry": "kocher",
+          "match": true
+        },
+        "year": {
+          "reference": [
+            1996
+          ],
+          "registry": [
+            1996,
+            1996,
+            1996,
+            2001
+          ],
+          "match": true
+        },
+        "container-title": {
+          "reference": "Advances in Cryptology: CRYPTO '96",
+          "registry": [
+            "Lecture Notes in Computer Science",
+            "Advances in Cryptology — CRYPTO ’96"
+          ],
+          "match": false
+        },
+        "volume": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        },
+        "issue": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        },
+        "page": {
+          "reference": "104-113",
+          "registry": "104-113",
+          "match": true
+        }
+      },
+      "registry": "Crossref",
+      "fetched_at": "2026-12-13T12:22:32.183746+00:00",
+      "record_sha256": "66c6a9de615815060803dc3a45b14805b3d14290214fc2ceda047894c0dcafc3",
+      "suggestions": [],
+      "message": "different fields: container-title"
+    },
+    {
+      "id": "kocher2019",
+      "doi": "10.1109/SP.2019.00002",
+      "outcome": "verified",
+      "compared_fields": {
+        "title": {
+          "reference": "Spectre Attacks: Exploiting Speculative Execution",
+          "registry": [
+            "Spectre Attacks: Exploiting Speculative Execution"
+          ],
+          "registry_subtitle": [],
+          "similarity": 1.0,
+          "match": true
+        },
+        "author": {
+          "reference": "kocher",
+          "registry": "kocher",
+          "match": true
+        },
+        "year": {
+          "reference": [
+            2019
+          ],
+          "registry": [
+            2019,
+            2019,
+            2019
+          ],
+          "match": true
+        },
+        "container-title": {
+          "reference": "2019 IEEE Symposium on Security and Privacy (SP)",
+          "registry": [
+            "2019 IEEE Symposium on Security and Privacy (SP)"
+          ],
+          "match": true
+        },
+        "volume": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        },
+        "issue": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        },
+        "page": {
+          "reference": "1-19",
+          "registry": "1-19",
+          "match": true
+        }
+      },
+      "registry": "Crossref",
+      "fetched_at": "2026-12-13T12:22:32.833405+00:00",
+      "record_sha256": "5a0864de7b71e094c65ca6d9c0260b469f918373a0244b7c4aeba88dcceadea0",
+      "suggestions": [],
+      "message": "identity matches"
+    },
+    {
+      "id": "lampson1973",
+      "doi": "10.1145/362375.362389",
+      "outcome": "verified",
+      "compared_fields": {
+        "title": {
+          "reference": "A note on the confinement problem",
+          "registry": [
+            "A note on the confinement problem"
+          ],
+          "registry_subtitle": [],
+          "similarity": 1.0,
+          "match": true
+        },
+        "author": {
+          "reference": "lampson",
+          "registry": "lampson",
+          "match": true
+        },
+        "year": {
+          "reference": [
+            1973
+          ],
+          "registry": [
+            1973,
+            1973,
+            1973,
+            1973
+          ],
+          "match": true
+        },
+        "container-title": {
+          "reference": "Communications of the ACM",
+          "registry": [
+            "Communications of the ACM"
+          ],
+          "match": true
+        },
+        "volume": {
+          "reference": "16",
+          "registry": "16",
+          "match": true
+        },
+        "issue": {
+          "reference": "10",
+          "registry": "10",
+          "match": true
+        },
+        "page": {
+          "reference": "613-615",
+          "registry": "613-615",
+          "match": true
+        }
+      },
+      "registry": "Crossref",
+      "fetched_at": "2026-12-13T12:22:33.367625+00:00",
+      "record_sha256": "29fbf367bfd13bb1114182e1d8e19e547589e51c9b8112c9b6a4cc3dd9ee688b",
+      "suggestions": [],
+      "message": "identity matches"
+    },
+    {
+      "id": "landauer1961",
+      "doi": "10.1147/rd.53.0183",
+      "outcome": "verified",
+      "compared_fields": {
+        "title": {
+          "reference": "Irreversibility and Heat Generation in the Computing Process",
+          "registry": [
+            "Irreversibility and Heat Generation in the Computing Process"
+          ],
+          "registry_subtitle": [],
+          "similarity": 1.0,
+          "match": true
+        },
+        "author": {
+          "reference": "landauer",
+          "registry": "landauer",
+          "match": true
+        },
+        "year": {
+          "reference": [
+            1961
+          ],
+          "registry": [
+            1961,
+            1961,
+            1961
+          ],
+          "match": true
+        },
+        "container-title": {
+          "reference": "IBM Journal of Research and Development",
+          "registry": [
+            "IBM Journal of Research and Development"
+          ],
+          "match": true
+        },
+        "volume": {
+          "reference": "5",
+          "registry": "5",
+          "match": true
+        },
+        "issue": {
+          "reference": "3",
+          "registry": "3",
+          "match": true
+        },
+        "page": {
+          "reference": "183-191",
+          "registry": "183-191",
+          "match": true
+        }
+      },
+      "registry": "Crossref",
+      "fetched_at": "2026-12-13T12:22:33.947908+00:00",
+      "record_sha256": "46da73288c4e84a6304a69281e3c5149be16405c4decfe1400bd5977a8329ed5",
+      "suggestions": [],
+      "message": "identity matches"
+    },
+    {
+      "id": "levin2026",
+      "doi": "10.3390/philosophies11050161",
+      "outcome": "verified",
+      "compared_fields": {
+        "title": {
+          "reference": "Ingressing Minds: Causal, Non-Physical Patterns In-Form Natural, Synthetic, and Hybrid Embodiments",
+          "registry": [
+            "Ingressing Minds: Causal, Non-Physical Patterns In-Form Natural, Synthetic, and Hybrid Embodiments"
+          ],
+          "registry_subtitle": [],
+          "similarity": 1.0,
+          "match": true
+        },
+        "author": {
+          "reference": "levin",
+          "registry": "levin",
+          "match": true
+        },
+        "year": {
+          "reference": [
+            2026
+          ],
+          "registry": [
+            2026,
+            2026,
+            2026
+          ],
+          "match": true
+        },
+        "container-title": {
+          "reference": "Philosophies",
+          "registry": [
+            "Philosophies"
+          ],
+          "match": true
+        },
+        "volume": {
+          "reference": "11",
+          "registry": "11",
+          "match": true
+        },
+        "issue": {
+          "reference": "5",
+          "registry": "5",
+          "match": true
+        },
+        "page": {
+          "reference": "161",
+          "registry": "161",
+          "match": true
+        }
+      },
+      "registry": "Crossref",
+      "fetched_at": "2026-12-13T12:22:34.859921+00:00",
+      "record_sha256": "ad41c0018a23221ab06f2e6bd63ba2b23494c93e33c284d6825a17f97423eaf6",
+      "suggestions": [],
+      "message": "identity matches"
+    },
+    {
+      "id": "lipner2012",
+      "doi": null,
+      "outcome": "unverified",
+      "compared_fields": {},
+      "registry": null,
+      "fetched_at": "2026-12-13T12:22:36.428164+00:00",
+      "record_sha256": null,
+      "suggestions": [
+        {
+          "DOI": "10.1109/msp.2012.87",
+          "title": [
+            "Lessons from VAX/SVS for High Assurance VM Systems"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.1109/hase.1999.809487",
+          "title": [
+            "Lessons from 342 medical device failures"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.1109/icre.2003.1232731",
+          "title": [
+            "The journey toward secure systems: achieving assurance"
+          ],
+          "registry": "Crossref"
+        }
+      ],
+      "message": "no DOI; identity reviewed by the referee",
+      "unverified_reason": "no_doi"
+    },
+    {
+      "id": "lipner2015",
+      "doi": "10.1109/MAHC.2015.27",
+      "outcome": "verified",
+      "compared_fields": {
+        "title": {
+          "reference": "The Birth and Death of the Orange Book",
+          "registry": [
+            "The Birth and Death of the Orange Book"
+          ],
+          "registry_subtitle": [],
+          "similarity": 1.0,
+          "match": true
+        },
+        "author": {
+          "reference": "lipner",
+          "registry": "lipner",
+          "match": true
+        },
+        "year": {
+          "reference": [
+            2015
+          ],
+          "registry": [
+            2015,
+            2015,
+            2015
+          ],
+          "match": true
+        },
+        "container-title": {
+          "reference": "IEEE Annals of the History of Computing",
+          "registry": [
+            "IEEE Annals of the History of Computing"
+          ],
+          "match": true
+        },
+        "volume": {
+          "reference": "37",
+          "registry": "37",
+          "match": true
+        },
+        "issue": {
+          "reference": "2",
+          "registry": "2",
+          "match": true
+        },
+        "page": {
+          "reference": "19-31",
+          "registry": "19-31",
+          "match": true
+        }
+      },
+      "registry": "Crossref",
+      "fetched_at": "2026-12-13T12:22:37.031116+00:00",
+      "record_sha256": "c1d8af61bd74f800a7d61d2833e87a7e96e7dfa37e46cad12074f21ad4b71e15",
+      "suggestions": [],
+      "message": "identity matches"
+    },
+    {
+      "id": "lovasz2009",
+      "doi": "10.1090/chel/367",
+      "outcome": "verified",
+      "compared_fields": {
+        "title": {
+          "reference": "Matching Theory",
+          "registry": [
+            "Matching Theory"
+          ],
+          "registry_subtitle": [],
+          "similarity": 1.0,
+          "match": true
+        },
+        "author": {
+          "reference": "lovasz",
+          "registry": "lovasz",
+          "match": true
+        },
+        "year": {
+          "reference": [
+            2009,
+            1986
+          ],
+          "registry": [
+            2009,
+            2009,
+            2009
+          ],
+          "match": true
+        },
+        "container-title": {
+          "reference": null,
+          "registry": [],
+          "match": true
+        },
+        "volume": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        },
+        "issue": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        },
+        "page": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        }
+      },
+      "registry": "Crossref",
+      "fetched_at": "2026-12-13T12:22:37.571108+00:00",
+      "record_sha256": "bb5327bb469122850cc03c04562ffeeb407f77b4ab17f57398c03acc00e4b15e",
+      "suggestions": [],
+      "message": "identity matches"
+    },
+    {
+      "id": "mantel2002",
+      "doi": "10.1109/SECPRI.2002.1004364",
+      "outcome": "unverified",
+      "compared_fields": {
+        "title": {
+          "reference": "On the composition of secure systems",
+          "registry": [
+            "On the composition of secure systems"
+          ],
+          "registry_subtitle": [],
+          "similarity": 1.0,
+          "match": true
+        },
+        "author": {
+          "reference": "mantel",
+          "registry": "mantel",
+          "match": true
+        },
+        "year": {
+          "reference": [
+            2002
+          ],
+          "registry": [],
+          "match": false
+        },
+        "container-title": {
+          "reference": "Proceedings 2002 IEEE Symposium on Security and Privacy",
+          "registry": [
+            "Proceedings 2002 IEEE Symposium on Security and Privacy"
+          ],
+          "match": true
+        },
+        "volume": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        },
+        "issue": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        },
+        "page": {
+          "reference": "88-101",
+          "registry": "88-101",
+          "match": true
+        }
+      },
+      "registry": "Crossref",
+      "fetched_at": "2026-12-13T12:22:39.431067+00:00",
+      "record_sha256": "2765b5fa9197e8597c7d0a35cdc1cca6d604081f70af919dbf6b64855922453a",
+      "suggestions": [
+        {
+          "DOI": "10.1109/secpri.2002.1004364",
+          "title": [
+            "On the composition of secure systems"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.1515/itit-2014-1079",
+          "title": [
+            "Reliably secure software systems"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.1007/978-1-4613-0029-8",
+          "title": [
+            "Principles of Secure Network Systems Design"
+          ],
+          "registry": "Crossref"
+        }
+      ],
+      "message": "unverified: identity comparison lacks a title, first author or publication year; rerun papers refs --verify --refresh",
+      "unverified_reason": "registry_unverified"
+    },
+    {
+      "id": "mccullough1987",
+      "doi": "10.1109/SP.1987.10009",
+      "outcome": "advisory",
+      "compared_fields": {
+        "title": {
+          "reference": "Specifications for Multi-Level Security and a Hook-Up",
+          "registry": [
+            "Specifications for Multi-Level Security and a Hook-Up"
+          ],
+          "registry_subtitle": [],
+          "similarity": 1.0,
+          "match": true
+        },
+        "author": {
+          "reference": "mccullough",
+          "registry": "mccullough",
+          "match": true
+        },
+        "year": {
+          "reference": [
+            1987
+          ],
+          "registry": [
+            1987,
+            1987,
+            1987
+          ],
+          "match": true
+        },
+        "container-title": {
+          "reference": "1987 IEEE Symposium on Security and Privacy",
+          "registry": [
+            "1987 IEEE Symposium on Security and Privacy"
+          ],
+          "match": true
+        },
+        "volume": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        },
+        "issue": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        },
+        "page": {
+          "reference": "161",
+          "registry": "161-161",
+          "match": false
+        }
+      },
+      "registry": "Crossref",
+      "fetched_at": "2026-12-13T12:22:39.977245+00:00",
+      "record_sha256": "16d3c06af992423058096fb4c0e211c046c2e6c61e68f983f84c6ff32326f53d",
+      "suggestions": [],
+      "message": "different fields: page"
+    },
+    {
+      "id": "mccullough1988",
+      "doi": "10.1109/SECPRI.1988.8110",
+      "outcome": "unverified",
+      "compared_fields": {
+        "title": {
+          "reference": "Noninterference and the composability of security properties",
+          "registry": [
+            "Noninterference and the composability of security properties"
+          ],
+          "registry_subtitle": [],
+          "similarity": 1.0,
+          "match": true
+        },
+        "author": {
+          "reference": "mccullough",
+          "registry": "mccullough",
+          "match": true
+        },
+        "year": {
+          "reference": [
+            1988
+          ],
+          "registry": [],
+          "match": false
+        },
+        "container-title": {
+          "reference": "Proceedings. 1988 IEEE Symposium on Security and Privacy",
+          "registry": [
+            "Proceedings. 1988 IEEE Symposium on Security and Privacy"
+          ],
+          "match": true
+        },
+        "volume": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        },
+        "issue": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        },
+        "page": {
+          "reference": "177-186",
+          "registry": "177-186",
+          "match": true
+        }
+      },
+      "registry": "Crossref",
+      "fetched_at": "2026-12-13T12:22:41.263137+00:00",
+      "record_sha256": "9dadaf9aba86f0f2e093489d64df16716414d0d0d8a69ed3d1fc23b57b3e1a58",
+      "suggestions": [
+        {
+          "DOI": "10.1109/secpri.1988.8110",
+          "title": [
+            "Noninterference and the composability of security properties"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.21236/ada200110",
+          "title": [
+            "Foundations of Ulysses: The Theory of Security"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.3233/jcs-1992-1203",
+          "title": [
+            "Aggregation and Separation as Noninterference Properties"
+          ],
+          "registry": "Crossref"
+        }
+      ],
+      "message": "unverified: identity comparison lacks a title, first author or publication year; rerun papers refs --verify --refresh",
+      "unverified_reason": "registry_unverified"
+    },
+    {
+      "id": "murray2013",
+      "doi": "10.1109/SP.2013.35",
+      "outcome": "verified",
+      "compared_fields": {
+        "title": {
+          "reference": "seL4: From General Purpose to a Proof of Information Flow Enforcement",
+          "registry": [
+            "seL4: From General Purpose to a Proof of Information Flow Enforcement"
+          ],
+          "registry_subtitle": [],
+          "similarity": 1.0,
+          "match": true
+        },
+        "author": {
+          "reference": "murray",
+          "registry": "murray",
+          "match": true
+        },
+        "year": {
+          "reference": [
+            2013
+          ],
+          "registry": [
+            2013,
+            2013,
+            2013
+          ],
+          "match": true
+        },
+        "container-title": {
+          "reference": "2013 IEEE Symposium on Security and Privacy",
+          "registry": [
+            "2013 IEEE Symposium on Security and Privacy"
+          ],
+          "match": true
+        },
+        "volume": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        },
+        "issue": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        },
+        "page": {
+          "reference": "415-429",
+          "registry": "415-429",
+          "match": true
+        }
+      },
+      "registry": "Crossref",
+      "fetched_at": "2026-12-13T12:22:41.820595+00:00",
+      "record_sha256": "b41d1754220e36ef969a1da5e055bee309f0355694ecf43d87da024383083a88",
+      "suggestions": [],
+      "message": "identity matches"
+    },
+    {
+      "id": "rajunas1986",
+      "doi": "10.1109/SP.1986.10000",
+      "outcome": "advisory",
+      "compared_fields": {
+        "title": {
+          "reference": "Security in KeyKOS",
+          "registry": [
+            "Security In Keykos™"
+          ],
+          "registry_subtitle": [],
+          "similarity": 0.9473684210526315,
+          "match": true
+        },
+        "author": {
+          "reference": "rajunas",
+          "registry": "rajunas",
+          "match": true
+        },
+        "year": {
+          "reference": [
+            1986
+          ],
+          "registry": [
+            1986,
+            1986,
+            1986
+          ],
+          "match": true
+        },
+        "container-title": {
+          "reference": "1986 IEEE Symposium on Security and Privacy",
+          "registry": [
+            "1986 IEEE Symposium on Security and Privacy"
+          ],
+          "match": true
+        },
+        "volume": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        },
+        "issue": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        },
+        "page": {
+          "reference": "78",
+          "registry": "78-78",
+          "match": false
+        }
+      },
+      "registry": "Crossref",
+      "fetched_at": "2026-12-13T12:22:42.481949+00:00",
+      "record_sha256": "ec7cc7614d0cdcf94f19532e3234ef0183a240826e82e5b7221a1afdd7523f30",
+      "suggestions": [],
+      "message": "different fields: page"
+    },
+    {
+      "id": "rassouli2020",
+      "doi": "10.1109/TIFS.2019.2903658",
+      "outcome": "verified",
+      "compared_fields": {
+        "title": {
+          "reference": "Optimal Utility-Privacy Trade-Off With Total Variation Distance as a Privacy Measure",
+          "registry": [
+            "Optimal Utility-Privacy Trade-Off With Total Variation Distance as a Privacy Measure"
+          ],
+          "registry_subtitle": [],
+          "similarity": 1.0,
+          "match": true
+        },
+        "author": {
+          "reference": "rassouli",
+          "registry": "rassouli",
+          "match": true
+        },
+        "year": {
+          "reference": [
+            2020
+          ],
+          "registry": [
+            2020,
+            2020,
+            2020
+          ],
+          "match": true
+        },
+        "container-title": {
+          "reference": "IEEE Transactions on Information Forensics and Security",
+          "registry": [
+            "IEEE Transactions on Information Forensics and Security"
+          ],
+          "match": true
+        },
+        "volume": {
+          "reference": "15",
+          "registry": "15",
+          "match": true
+        },
+        "issue": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        },
+        "page": {
+          "reference": "594-603",
+          "registry": "594-603",
+          "match": true
+        }
+      },
+      "registry": "Crossref",
+      "fetched_at": "2026-12-13T12:22:43.080538+00:00",
+      "record_sha256": "633ad755e7c0303500e5e2204422822f97d8c3b9bd0eca02e39df972744b3d03",
+      "suggestions": [],
+      "message": "identity matches"
+    },
+    {
+      "id": "saltzer1975",
+      "doi": "10.1109/PROC.1975.9939",
+      "outcome": "verified",
+      "compared_fields": {
+        "title": {
+          "reference": "The protection of information in computer systems",
+          "registry": [
+            "The protection of information in computer systems"
+          ],
+          "registry_subtitle": [],
+          "similarity": 1.0,
+          "match": true
+        },
+        "author": {
+          "reference": "saltzer",
+          "registry": "saltzer",
+          "match": true
+        },
+        "year": {
+          "reference": [
+            1975
+          ],
+          "registry": [
+            1975,
+            1975,
+            1975
+          ],
+          "match": true
+        },
+        "container-title": {
+          "reference": "Proceedings of the IEEE",
+          "registry": [
+            "Proceedings of the IEEE"
+          ],
+          "match": true
+        },
+        "volume": {
+          "reference": "63",
+          "registry": "63",
+          "match": true
+        },
+        "issue": {
+          "reference": "9",
+          "registry": "9",
+          "match": true
+        },
+        "page": {
+          "reference": "1278-1308",
+          "registry": "1278-1308",
+          "match": true
+        }
+      },
+      "registry": "Crossref",
+      "fetched_at": "2026-12-13T12:22:43.700806+00:00",
+      "record_sha256": "5988434a048108e4c916d811250829282d3e4f07c5a58941406849be64a85361",
+      "suggestions": [],
+      "message": "identity matches"
+    },
+    {
+      "id": "schell2001",
+      "doi": "10.1109/ACSAC.2001.991537",
+      "outcome": "unverified",
+      "compared_fields": {
+        "title": {
+          "reference": "Information security: science, pseudoscience, and flying pigs",
+          "registry": [
+            "Information security: science, pseudoscience, and flying pigs"
+          ],
+          "registry_subtitle": [],
+          "similarity": 1.0,
+          "match": true
+        },
+        "author": {
+          "reference": "schell",
+          "registry": "schell",
+          "match": true
+        },
+        "year": {
+          "reference": [
+            2001
+          ],
+          "registry": [],
+          "match": false
+        },
+        "container-title": {
+          "reference": "Seventeenth Annual Computer Security Applications Conference",
+          "registry": [
+            "Seventeenth Annual Computer Security Applications Conference"
+          ],
+          "match": true
+        },
+        "volume": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        },
+        "issue": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        },
+        "page": {
+          "reference": "205-216",
+          "registry": "205-216",
+          "match": true
+        }
+      },
+      "registry": "Crossref",
+      "fetched_at": "2026-12-13T12:22:45.747758+00:00",
+      "record_sha256": "2e57467179e7b0b87e7f78da74641c91f839924e03be643b89e49d12cb1969f0",
+      "suggestions": [
+        {
+          "DOI": "10.1109/acsac.2001.991537",
+          "title": [
+            "Information security: science, pseudoscience, and flying pigs"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.1007/978-3-319-42605-1_4",
+          "title": [
+            "Flying Saucers"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.1242/jcs.114.19.3407",
+          "title": [
+            "Of flying pigs, the perfect experiment, and fatally flawed dogma. A response"
+          ],
+          "registry": "Crossref"
+        }
+      ],
+      "message": "unverified: identity comparison lacks a title, first author or publication year; rerun papers refs --verify --refresh",
+      "unverified_reason": "registry_unverified"
+    },
+    {
+      "id": "shamir1979",
+      "doi": "10.1145/359168.359176",
+      "outcome": "verified",
+      "compared_fields": {
+        "title": {
+          "reference": "How to share a secret",
+          "registry": [
+            "How to share a secret"
+          ],
+          "registry_subtitle": [],
+          "similarity": 1.0,
+          "match": true
+        },
+        "author": {
+          "reference": "shamir",
+          "registry": "shamir",
+          "match": true
+        },
+        "year": {
+          "reference": [
+            1979
+          ],
+          "registry": [
+            1979,
+            1979,
+            1979,
+            1979
+          ],
+          "match": true
+        },
+        "container-title": {
+          "reference": "Communications of the ACM",
+          "registry": [
+            "Communications of the ACM"
+          ],
+          "match": true
+        },
+        "volume": {
+          "reference": "22",
+          "registry": "22",
+          "match": true
+        },
+        "issue": {
+          "reference": "11",
+          "registry": "11",
+          "match": true
+        },
+        "page": {
+          "reference": "612-613",
+          "registry": "612-613",
+          "match": true
+        }
+      },
+      "registry": "Crossref",
+      "fetched_at": "2026-12-13T12:22:46.282539+00:00",
+      "record_sha256": "bf8a629cd8376678255aaa5089d1cb1bdff7565a8b69b618c909751c47eec30a",
+      "suggestions": [],
+      "message": "identity matches"
+    },
+    {
+      "id": "smith2009",
+      "doi": "10.1007/978-3-642-00596-1_21",
+      "outcome": "advisory",
+      "compared_fields": {
+        "title": {
+          "reference": "On the Foundations of Quantitative Information Flow",
+          "registry": [
+            "On the Foundations of Quantitative Information Flow"
+          ],
+          "registry_subtitle": [],
+          "similarity": 1.0,
+          "match": true
+        },
+        "author": {
+          "reference": "smith",
+          "registry": "smith",
+          "match": true
+        },
+        "year": {
+          "reference": [
+            2009
+          ],
+          "registry": [
+            2009,
+            2009,
+            2009
+          ],
+          "match": true
+        },
+        "container-title": {
+          "reference": "Foundations of Software Science and Computational Structures",
+          "registry": [
+            "Lecture Notes in Computer Science",
+            "Foundations of Software Science and Computational Structures"
+          ],
+          "match": false
+        },
+        "volume": {
+          "reference": "5504",
+          "registry": null,
+          "match": false
+        },
+        "issue": {
+          "reference": null,
+          "registry": null,
+          "match": true
+        },
+        "page": {
+          "reference": "288-302",
+          "registry": "288-302",
+          "match": true
+        }
+      },
+      "registry": "Crossref",
+      "fetched_at": "2026-12-13T12:22:46.888891+00:00",
+      "record_sha256": "d08c60aa6817a44fdadd0004ad5b7d57c9326bbacb6e713ac9e7df1109ce2452",
+      "suggestions": [],
+      "message": "different fields: container-title, volume"
+    },
+    {
+      "id": "tcsec1985",
+      "doi": null,
+      "outcome": "unverified",
+      "compared_fields": {},
+      "registry": null,
+      "fetched_at": "2026-12-13T12:22:47.862502+00:00",
+      "record_sha256": null,
+      "suggestions": [
+        {
+          "DOI": "10.1007/978-1-349-12020-8_1",
+          "title": [
+            "Department of Defense Trusted Computer System Evaluation Criteria"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.1007/978-1-349-12020-8_11",
+          "title": [
+            "Computer Security Subsystem Interpretation of The Trusted Computer System Evaluation Criteria"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.1007/978-1-349-12020-8_17",
+          "title": [
+            "Trusted Product Evaluation Questionnaire"
+          ],
+          "registry": "Crossref"
+        }
+      ],
+      "message": "no DOI; identity reviewed by the referee",
+      "unverified_reason": "no_doi"
+    },
+    {
+      "id": "vaneck1985",
+      "doi": "10.1016/0167-4048(85)90046-X",
+      "outcome": "verified",
+      "compared_fields": {
+        "title": {
+          "reference": "Electromagnetic radiation from video display units: An eavesdropping risk?",
+          "registry": [
+            "Electromagnetic radiation from video display units: An eavesdropping risk?"
+          ],
+          "registry_subtitle": [],
+          "similarity": 1.0,
+          "match": true
+        },
+        "author": {
+          "reference": "eck",
+          "registry": "eck",
+          "match": true
+        },
+        "year": {
+          "reference": [
+            1985
+          ],
+          "registry": [
+            1985,
+            1985,
+            1985
+          ],
+          "match": true
+        },
+        "container-title": {
+          "reference": "Computers & Security",
+          "registry": [
+            "Computers &amp; Security"
+          ],
+          "match": true
+        },
+        "volume": {
+          "reference": "4",
+          "registry": "4",
+          "match": true
+        },
+        "issue": {
+          "reference": "4",
+          "registry": "4",
+          "match": true
+        },
+        "page": {
+          "reference": "269-286",
+          "registry": "269-286",
+          "match": true
+        }
+      },
+      "registry": "Crossref",
+      "fetched_at": "2026-12-13T12:22:48.399985+00:00",
+      "record_sha256": "6d85a764d296d4b56d6acc56ddd2479f000cc14304ac251fcac36190b5a19ce7",
+      "suggestions": [],
+      "message": "identity matches"
+    },
+    {
+      "id": "wang2022",
+      "doi": null,
+      "outcome": "unverified",
+      "compared_fields": {},
+      "registry": null,
+      "fetched_at": "2026-12-13T12:22:49.568026+00:00",
+      "record_sha256": null,
+      "suggestions": [
+        {
+          "DOI": "10.1109/mm.2023.3274619",
+          "title": [
+            "Hertzbleed: Turning Power Side-Channel Attacks Into Remote Timing Attacks on x86"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.70675/147660c1zf185z4c54za18eza5ac48f3f653",
+          "title": [
+            "Formally computer-verified protections against timing-based side-channel attacks"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.1109/sp.2009.19",
+          "title": [
+            "Practical Mitigations for Timing-Based Side-Channel Attacks on Modern x86 Processors"
+          ],
+          "registry": "Crossref"
+        }
+      ],
+      "message": "no DOI; identity reviewed by the referee",
+      "unverified_reason": "no_doi"
+    },
+    {
+      "id": "whitten1999",
+      "doi": null,
+      "outcome": "unverified",
+      "compared_fields": {},
+      "registry": null,
+      "fetched_at": "2026-12-13T12:22:50.437108+00:00",
+      "record_sha256": null,
+      "suggestions": [
+        {
+          "DOI": "10.1109/mic.2015.16",
+          "title": [
+            "Why Won't Johnny Encrypt?"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.1145/3407023.3407083",
+          "title": [
+            "SoK"
+          ],
+          "registry": "Crossref"
+        },
+        {
+          "DOI": "10.5220/0005562203610368",
+          "title": [
+            "Light Blind: Why Encrypt If You Can Share?"
+          ],
+          "registry": "Crossref"
+        }
+      ],
+      "message": "no DOI; identity reviewed by the referee",
+      "unverified_reason": "no_doi"
+    }
+  ]
+}

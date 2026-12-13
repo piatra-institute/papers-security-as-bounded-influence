@@ -1,0 +1,707 @@
+{
+ "all_checks_pass": true,
+ "checks": {
+  "composition_counts_match_seed": true,
+  "composition_criteria_agree": true,
+  "eight_worker_triples_match_seed": true,
+  "ledger_all_controls_caught": true,
+  "ledger_no_violation": true,
+  "signal_monte_carlo_within_4_se": true,
+  "theorem_grid_within_1e-7": true
+ },
+ "composition": {
+  "binomials": {
+   "C10_3": 120,
+   "C10_4": 210,
+   "C10_5": 252
+  },
+  "eight_structure": {
+   "compatible_split_counts": {
+    "8": 105
+   },
+   "feasible_by_size_from_matchings": {
+    "1": 35,
+    "2": 595,
+    "3": 3360,
+    "4": 6720,
+    "5": 5880,
+    "6": 2940,
+    "7": 840,
+    "8": 105,
+    "9": 0
+   },
+   "pairwise_overlap_counts": {
+    "1": 2520,
+    "2": 2310,
+    "4": 630
+   },
+   "perfect_matchings": 105,
+   "splits": 35
+  },
+  "eight_workers": {
+   "count_four": {
+    "full": 6720,
+    "total": 52360
+   },
+   "counts": {
+    "1": {
+     "full": 35,
+     "total": 35
+    },
+    "2": {
+     "full": 595,
+     "total": 595
+    },
+    "3": {
+     "full": 3360,
+     "total": 6545
+    }
+   },
+   "criterion_disagreements": 0
+  },
+  "six_minimal_infeasible": {
+   "1": 0,
+   "10": 0,
+   "2": 0,
+   "3": 60,
+   "4": 0,
+   "5": 0,
+   "6": 0,
+   "7": 0,
+   "8": 0,
+   "9": 0
+  },
+  "six_structure": {
+   "compatible_split_counts": {
+    "4": 15
+   },
+   "feasible_by_size_from_matchings": {
+    "1": 10,
+    "2": 45,
+    "3": 60,
+    "4": 15,
+    "5": 0
+   },
+   "pairwise_overlap_counts": {
+    "1": 60,
+    "2": 45
+   },
+   "perfect_matchings": 15,
+   "splits": 10
+  },
+  "six_workers": {
+   "counts": {
+    "1": {
+     "full": 10,
+     "total": 10
+    },
+    "10": {
+     "full": 0,
+     "total": 1
+    },
+    "2": {
+     "full": 45,
+     "total": 45
+    },
+    "3": {
+     "full": 60,
+     "total": 120
+    },
+    "4": {
+     "full": 15,
+     "total": 210
+    },
+    "5": {
+     "full": 0,
+     "total": 252
+    },
+    "6": {
+     "full": 0,
+     "total": 210
+    },
+    "7": {
+     "full": 0,
+     "total": 120
+    },
+    "8": {
+     "full": 0,
+     "total": 45
+    },
+    "9": {
+     "full": 0,
+     "total": 10
+    }
+   },
+   "criterion_disagreements": 0
+  },
+  "worked_example": {
+   "prefixes": {
+    "1": {
+     "label_symmetric": true,
+     "universal_receipts": [
+      [
+       1
+      ]
+     ]
+    },
+    "2": {
+     "label_symmetric": true,
+     "universal_receipts": [
+      [
+       1,
+       1
+      ]
+     ]
+    },
+    "3": {
+     "label_symmetric": false,
+     "universal_receipts": []
+    }
+   },
+   "side_codes": [
+    "000",
+    "011",
+    "101",
+    "110",
+    "001",
+    "110"
+   ]
+  }
+ },
+ "environment": {
+  "matplotlib": "3.10.7",
+  "numpy": "2.3.5",
+  "platform": "macOS-15.1-arm64-arm-64bit",
+  "python": "3.12.11",
+  "scipy": "1.16.3",
+  "seed": 20261213
+ },
+ "frontier": {
+  "instances": 245,
+  "max_abs_error": 2.220446049250313e-16,
+  "max_tv_excess": 2.1094237467877974e-15,
+  "session": {
+   "c": 0.8333333333333334,
+   "max_gap_closed_vs_enumerated": 1.7319479184152442e-14,
+   "p_for_session_tv_0.1_over_10_rounds": 0.012576890152542663,
+   "p_single_round": 0.12,
+   "tv_by_rounds": {
+    "1": 0.09999999999999998,
+    "10": 0.6513215599,
+    "2": 0.18999999999999995,
+    "3": 0.2709999999999999,
+    "4": 0.3439,
+    "5": 0.40950999999999993,
+    "6": 0.46855899999999995,
+    "7": 0.5217030999999999,
+    "8": 0.5695327899999999,
+    "9": 0.6125795109999999
+   },
+   "tv_enumerated": {
+    "1": 0.09999999999999999,
+    "2": 0.19000000000000042,
+    "3": 0.27100000000000324,
+    "4": 0.3439000000000173
+   }
+  },
+  "views_m6_k2_d2": {
+   "composed_1": {
+    "0": 1.0,
+    "0.05": 1.0,
+    "0.1": 1.0,
+    "0.25": 1.0,
+    "0.5": 1.0,
+    "0.75": 1.0,
+    "1": 1.0
+   },
+   "composed_2": {
+    "0": 1.0,
+    "0.05": 1.0,
+    "0.1": 1.0,
+    "0.25": 1.0,
+    "0.5": 1.0,
+    "0.75": 1.0,
+    "1": 1.0
+   },
+   "composed_3": {
+    "0": -0.0,
+    "0.05": 0.05999999999999994,
+    "0.1": 0.11999999999999988,
+    "0.25": 0.30000000000000004,
+    "0.5": 0.6,
+    "0.75": 0.9,
+    "1": 1.0
+   },
+   "exact": {
+    "0": -0.0,
+    "0.05": 0.05999999999999994,
+    "0.1": 0.11999999999999988,
+    "0.25": 0.30000000000000004,
+    "0.5": 0.6,
+    "0.75": 0.9,
+    "1": 1.0
+   },
+   "success_only": {
+    "0": 1.0,
+    "0.05": 1.0,
+    "0.1": 1.0,
+    "0.25": 1.0,
+    "0.5": 1.0,
+    "0.75": 1.0,
+    "1": 1.0
+   },
+   "three_pairs": {
+    "0": -0.0,
+    "0.05": 0.07500000000000007,
+    "0.1": 0.1499999999999999,
+    "0.25": 0.375,
+    "0.5": 0.75,
+    "0.75": 1.0,
+    "1": 1.0
+   },
+   "two_triples": {
+    "0": 1.0,
+    "0.05": 1.0,
+    "0.1": 1.0,
+    "0.25": 1.0,
+    "0.5": 1.0,
+    "0.75": 1.0,
+    "1": 1.0
+   }
+  }
+ },
+ "ledger": {
+  "controls_caught": 5,
+  "exhaustive": {
+   "1": {
+    "max_shortest_depth": 4,
+    "states": 8,
+    "transitions": 12,
+    "violation": null
+   },
+   "1,1": {
+    "max_shortest_depth": 8,
+    "states": 76,
+    "transitions": 225,
+    "violation": null
+   },
+   "2": {
+    "max_shortest_depth": 8,
+    "states": 45,
+    "transitions": 128,
+    "violation": null
+   },
+   "2,1": {
+    "max_shortest_depth": 12,
+    "states": 474,
+    "transitions": 2029,
+    "violation": null
+   },
+   "2,2": {
+    "max_shortest_depth": 16,
+    "states": 3186,
+    "transitions": 17807,
+    "violation": null
+   },
+   "3": {
+    "max_shortest_depth": 12,
+    "states": 204,
+    "transitions": 838,
+    "violation": null
+   },
+   "3,2": {
+    "max_shortest_depth": 20,
+    "states": 16746,
+    "transitions": 114304,
+    "violation": null
+   },
+   "4": {
+    "max_shortest_depth": 16,
+    "states": 810,
+    "transitions": 4297,
+    "violation": null
+   },
+   "5": {
+    "max_shortest_depth": 20,
+    "states": 2910,
+    "transitions": 18787,
+    "violation": null
+   },
+   "6": {
+    "max_shortest_depth": 24,
+    "states": 9693,
+    "transitions": 73341,
+    "violation": null
+   }
+  },
+  "fresh_allowance_example": {
+   "conserved_total": 100,
+   "processes": 111,
+   "total_allowance_minted": 11100
+  },
+  "histories_total_len12_B3": 219041904,
+  "histories_up_to_length": {
+   "2,1": {
+    "1": 5,
+    "10": 35752196,
+    "11": 172986388,
+    "12": 815094411,
+    "2": 31,
+    "3": 191,
+    "4": 1179,
+    "5": 7202,
+    "6": 42807,
+    "7": 245582,
+    "8": 1352117,
+    "9": 7112751
+   },
+   "3": {
+    "1": 3,
+    "10": 8750832,
+    "11": 39153913,
+    "12": 168813808,
+    "2": 15,
+    "3": 77,
+    "4": 423,
+    "5": 2375,
+    "6": 13219,
+    "7": 71718,
+    "8": 374554,
+    "9": 1860967
+   }
+  },
+  "negative_controls": {
+   "mint_on_delegate": {
+    "description": "give a child a fresh allowance without debiting the parent hold",
+    "violation": {
+     "issue": "conservation",
+     "length": 2,
+     "witness": [
+      "admit (2,)",
+      "delegate h0 (1,)"
+     ]
+    }
+   },
+   "refund_uncertain": {
+    "description": "return an uncertain hold's unused part to the free pool without proof of stop",
+    "violation": {
+     "issue": "coverage",
+     "length": 4,
+     "witness": [
+      "admit (1,)",
+      "lose h0",
+      "refund h0",
+      "consume z0"
+     ]
+    }
+   },
+   "settle_full_refund": {
+    "description": "on settlement return the whole hold to the free pool and also record consumption",
+    "violation": {
+     "issue": "conservation",
+     "length": 3,
+     "witness": [
+      "admit (1,)",
+      "consume h0",
+      "settle h0"
+     ]
+    }
+   },
+   "settle_keeps_hold": {
+    "description": "settle without removing the hold (replayed settlement)",
+    "violation": {
+     "issue": "conservation",
+     "length": 2,
+     "witness": [
+      "admit (1,)",
+      "settle h0"
+     ]
+    }
+   },
+   "uncapped_executor": {
+    "description": "let an executor consume beyond its hold amount",
+    "violation": {
+     "issue": "coverage",
+     "length": 3,
+     "witness": [
+      "admit (1,)",
+      "consume h0",
+      "consume h0"
+     ]
+    }
+   }
+  },
+  "total_states": 34152,
+  "total_transitions": 231768,
+  "violations_under_correct_rules": 0
+ },
+ "runtime_seconds": 8.8,
+ "signal": {
+  "accuracy_10000_independent": 0.8413447460685429,
+  "accuracy_one_reading": 0.5039893563146316,
+  "ceiling_equicorrelated": {
+   "0.0001": 0.8413447460685429,
+   "0.001": 0.6240851829770754,
+   "0.01": 0.539827837277029,
+   "1e-05": 0.9992172988709987
+  },
+  "critical_correlation": {
+   "0.75": 0.0002198109338317733,
+   "0.9": 6.088745603777449e-05,
+   "0.99": 1.8477817938610102e-05
+  },
+  "curves": {
+   "rho=0": {
+    "1": 0.5039893563146316,
+    "10": 0.5126135603150198,
+    "100": 0.539827837277029,
+    "1000": 0.6240851829770754,
+    "10000": 0.8413447460685429,
+    "100000": 0.9992172988709987
+   },
+   "rho=0.0001": {
+    "1": 0.5039893563146316,
+    "10": 0.5126078899306067,
+    "100": 0.5396327879984768,
+    "1000": 0.6184929246369306,
+    "10000": 0.7602554314692848,
+    "100000": 0.829823226261899
+   },
+   "rho=0.001": {
+    "1": 0.5039893563146316,
+    "10": 0.5125571982447129,
+    "100": 0.5379973227984982,
+    "1000": 0.5884901220690645,
+    "10000": 0.6184929246369306,
+    "100000": 0.6234900703386841
+   },
+   "rho=1e-05": {
+    "1": 0.5039893563146316,
+    "10": 0.5126129929322691,
+    "100": 0.5398082026548461,
+    "1000": 0.6234900703386841,
+    "10000": 0.829823226261899,
+    "100000": 0.9873265237230903
+   }
+  },
+  "monte_carlo": {
+   "checks": [
+    {
+     "exact": 0.8413447460685429,
+     "n": 100,
+     "phi": 0.0,
+     "rho": 0.0,
+     "se": 0.0018267714986513908,
+     "simulated": 0.8368,
+     "snr": 0.1,
+     "z": -2.4878568950183886
+    },
+    {
+     "exact": 0.659082366154589,
+     "n": 100,
+     "phi": 0.0,
+     "rho": 0.05,
+     "se": 0.0023700886100452936,
+     "simulated": 0.657625,
+     "snr": 0.1,
+     "z": -0.6148994381105324
+    },
+    {
+     "exact": 0.7200853890414615,
+     "n": 100,
+     "phi": 0.5,
+     "rho": 0.0,
+     "se": 0.00224478518755397,
+     "simulated": 0.717375,
+     "snr": 0.1,
+     "z": -1.2074157725598926
+    },
+    {
+     "exact": 0.5984005476653885,
+     "n": 100,
+     "phi": 0.9,
+     "rho": 0.0,
+     "se": 0.002451108587043583,
+     "simulated": 0.59745,
+     "snr": 0.1,
+     "z": -0.38780316401037057
+    },
+    {
+     "exact": 0.6610122785446062,
+     "n": 25,
+     "phi": 0.0,
+     "rho": 0.2,
+     "se": 0.002366828289916033,
+     "simulated": 0.659275,
+     "snr": 0.2,
+     "z": -0.734011230137772
+    }
+   ],
+   "max_abs_z": 2.4878568950183886,
+   "trials": 40000
+  },
+  "samples_needed_ar1": {
+   "0.75": {
+    "0": 4550,
+    "0.5": 13647,
+    "0.9": 86420,
+    "0.99": 905126
+   },
+   "0.9": {
+    "0": 16424,
+    "0.5": 49270,
+    "0.9": 312034,
+    "0.99": 3268128
+   },
+   "0.99": {
+    "0": 54119,
+    "0.5": 162355,
+    "0.9": 1028242,
+    "0.99": 10769472
+   }
+  },
+  "samples_needed_equicorrelated": {
+   "0.75": {
+    "0": 4550,
+    "0.0001": 8346,
+    "0.001": null,
+    "1e-05": 4767,
+    "1e-06": 4571,
+    "3e-05": 5269
+   },
+   "0.9": {
+    "0": 16424,
+    "0.0001": null,
+    "0.001": null,
+    "1e-05": 19652,
+    "1e-06": 16698,
+    "3e-05": 32375
+   },
+   "0.99": {
+    "0": 54119,
+    "0.0001": null,
+    "0.001": null,
+    "1e-05": 117954,
+    "1e-06": 57216,
+    "3e-05": null
+   }
+  },
+  "samples_needed_independent": {
+   "0.75": 4550,
+   "0.9": 16424,
+   "0.99": 54119
+  },
+  "snr": 0.01
+ },
+ "wages": {
+  "claimed_annual_pay": 12000000.0,
+  "claimed_over_security_p90": 60.0450337753315,
+  "claimed_over_software_p90": 55.89975310942377,
+  "data_sha256": "8173ea7f2c7804a4db76ae0dc387abcebc172700a30dda16c579fda67342d8ae",
+  "estimate_years": [
+   "2025"
+  ],
+  "fetched_at_utc": "2026-12-13T12:03:36Z",
+  "security_median_over_all": 2.5339348764221263,
+  "security_median_over_software": 0.9499926459773496,
+  "security_p90_over_software_p90": 0.9309638049098616,
+  "table": {
+   "000000": {
+    "annual_mean": 69770.0,
+    "annual_median": 50980.0,
+    "annual_p10": 31200.0,
+    "annual_p25": 37590.0,
+    "annual_p75": 80520.0,
+    "annual_p90": 128560.0,
+    "employment": 155495730.0,
+    "median_ratio_to_all_occupations": 1.0,
+    "median_ratio_to_security_analysts": 0.39464313361201425,
+    "name": "All occupations"
+   },
+   "113021": {
+    "annual_mean": 192160.0,
+    "annual_median": 175140.0,
+    "annual_p10": 107550.0,
+    "annual_p25": 138060.0,
+    "annual_p75": 220730.0,
+    "annual_p90": 297510.0,
+    "employment": 670570.0,
+    "median_ratio_to_all_occupations": 3.4354648881914476,
+    "median_ratio_to_security_analysts": 1.355782628889921,
+    "name": "Computer and information systems managers"
+   },
+   "151212": {
+    "annual_mean": 132510.0,
+    "annual_median": 129180.0,
+    "annual_p10": 75090.0,
+    "annual_p25": 97810.0,
+    "annual_p75": 163500.0,
+    "annual_p90": 199850.0,
+    "employment": 190650.0,
+    "median_ratio_to_all_occupations": 2.5339348764221263,
+    "median_ratio_to_security_analysts": 1.0,
+    "name": "Information security analysts"
+   },
+   "151221": {
+    "annual_mean": 153930.0,
+    "annual_median": 140300.0,
+    "annual_p10": 82200.0,
+    "annual_p25": 103570.0,
+    "annual_p75": 188700.0,
+    "annual_p90": 230630.0,
+    "employment": 37200.0,
+    "median_ratio_to_all_occupations": 2.7520596312279326,
+    "median_ratio_to_security_analysts": 1.0860814367549156,
+    "name": "Computer and information research scientists"
+   },
+   "151241": {
+    "annual_mean": 139580.0,
+    "annual_median": 134050.0,
+    "annual_p10": 79900.0,
+    "annual_p25": 104620.0,
+    "annual_p75": 168200.0,
+    "annual_p90": 202680.0,
+    "employment": 179740.0,
+    "median_ratio_to_all_occupations": 2.629462534327187,
+    "median_ratio_to_security_analysts": 1.0376993342622698,
+    "name": "Computer network architects"
+   },
+   "151244": {
+    "annual_mean": 103680.0,
+    "annual_median": 99130.0,
+    "annual_p10": 62640.0,
+    "annual_p25": 78010.0,
+    "annual_p75": 126640.0,
+    "annual_p90": 155050.0,
+    "employment": 314340.0,
+    "median_ratio_to_all_occupations": 1.9444880345233424,
+    "median_ratio_to_security_analysts": 0.7673788512153584,
+    "name": "Network and computer systems administrators"
+   },
+   "151252": {
+    "annual_mean": 148100.0,
+    "annual_median": 135980.0,
+    "annual_p10": 82460.0,
+    "annual_p25": 105210.0,
+    "annual_p75": 171980.0,
+    "annual_p90": 214670.0,
+    "employment": 1687890.0,
+    "median_ratio_to_all_occupations": 2.667320517850137,
+    "median_ratio_to_security_analysts": 1.0526397275119987,
+    "name": "Software developers"
+   },
+   "151299": {
+    "annual_mean": 122230.0,
+    "annual_median": 116580.0,
+    "annual_p10": 55940.0,
+    "annual_p25": 79370.0,
+    "annual_p75": 157500.0,
+    "annual_p90": 188470.0,
+    "employment": 435370.0,
+    "median_ratio_to_all_occupations": 2.2867791290702235,
+    "median_ratio_to_security_analysts": 0.9024616813748259,
+    "name": "Computer occupations, all other"
+   }
+  }
+ }
+}

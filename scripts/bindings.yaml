@@ -1,0 +1,590 @@
+# Numeral bindings for paper/PAPER.md, checked by scripts/numeral_audit.py.
+# `line` selects a manuscript line (unique substring); `span` selects the text within it
+# (default: the whole line). Every numeral occurrence inside the span is bound by the entry.
+bindings:
+  # ---- Abstract ---------------------------------------------------------------------------
+  - line: 'A common complaint holds that secure software was a solved problem'
+    span: 'by the mid-1980s'
+    kind: hypothesis
+    note: The dating used by the hypothesis under test.
+  - line: 'A common complaint holds that secure software was a solved problem'
+    span: 'in 2025 the median information security analyst earned 2.53 times'
+    kind: computation
+    conditions: 2025 national cross-industry OEWS estimates frozen in simulation/data
+    values:
+      - {pointer: /wages/estimate_years/0, decimals: 0, units: estimate year, id: abstract-oews-year}
+      - {pointer: /wages/security_median_over_all, decimals: 2, units: ratio of medians, id: abstract-sec-over-all}
+  - line: 'A common complaint holds that secure software was a solved problem'
+    span: 'Three results follow.'
+    kind: enumeration
+    note: The ledger, accumulation and composition results in the next sentences.
+  - line: 'A common complaint holds that secure software was a solved problem'
+    span: 'an exhaustive search of 34,152 states, while five plausible shortcuts fail within 4 transitions'
+    kind: computation
+    conditions: exhaustive reachable-state search over ten budgets; negative controls at a budget of four units
+    values:
+      - {pointer: /ledger/total_states, decimals: 0, units: reachable states, id: abstract-ledger-states}
+      - {fixed: true, note: Number of broken rules defined in bounded/ledger.py.}
+      - {pointer: /ledger/negative_controls/refund_uncertain/violation/length, decimals: 0, units: transitions (longest shortest witness), id: abstract-longest-witness}
+  - line: 'A common complaint holds that secure software was a solved problem'
+    span: 'A signal at 1% of the noise'
+    kind: computation
+    values:
+      - {pointer: /signal/snr, scale: 100, decimals: 0, units: signal amplitude as percent of noise standard deviation, id: abstract-snr}
+  - line: 'A common complaint holds that secure software was a solved problem'
+    span: 'a correlation of $10^{-4}$ between readings caps accuracy at 84.1%'
+    kind: computation
+    conditions: equicorrelated Gaussian readings, a/sigma = 0.01, limit of many readings
+    values:
+      - {fixed: true, note: Correlation value from the grid (mantissa 10).}
+      - {fixed: true, note: Correlation value from the grid (exponent).}
+      - {pointer: /signal/ceiling_equicorrelated/0.0001, scale: 100, decimals: 1, units: percent accuracy ceiling, id: abstract-ceiling}
+  # ---- Hypothesis and history ------------------------------------------------------
+  - line: '## A hypothesis about forty years'
+    kind: hypothesis
+    note: The period named by the hypothesis under test (insecure defaults over the past 40 years).
+  - line: 'A familiar complaint among builders'
+    kind: hypothesis
+    note: The dating used by the hypothesis under test (security solved since the 1980s).
+  - line: 'The hypothesis bundles three claims'
+    span: 'three claims'
+    kind: enumeration
+    note: The technical, economic and pay claims listed in the following sentences.
+  - line: 'The hypothesis bundles three claims'
+    span: 'by the mid-1980s'
+    kind: hypothesis
+    note: The dating used by the hypothesis under test.
+  - line: 'Idealised results in three settings'
+    kind: enumeration
+    note: The ledger, accumulation and composition results listed in the paragraph.
+  - line: '## What was known by the mid-1980s'
+    kind: hypothesis
+    note: The dating used by the hypothesis under test.
+  - line: 'The Multics evaluation tested these ideas'
+    span: 'retrospective of 2002'
+    kind: reference
+    cite: karger2002
+  - line: 'Lampson had already defined the harder problem'
+    span: 'reducing it to zero'
+    kind: source
+    claim: lampson-bill
+  - line: 'The Department of Defense codified'
+    span: 'faster than 100 bits per second'
+    kind: source
+    claim: tcsec-covert-guideline
+  - line: 'The Department of Defense codified'
+    span: 'below one bit per second'
+    kind: source
+    claim: tcsec-covert-guideline
+  - line: 'The Department of Defense codified'
+    span: 'exceed one bit in ten seconds'
+    kind: source
+    claim: tcsec-covert-guideline
+  - line: 'The most complete test of the hypothesis'
+    span: 'The 1990 paper'
+    kind: reference
+    cite: karger1990
+  - line: 'The most complete test of the hypothesis'
+    span: 'By 1989 the system'
+    kind: source
+    claim: vax-cancellation
+  - line: 'The most complete test of the hypothesis'
+    span: 'in February 1990'
+    kind: source
+    claim: vax-cancellation
+  - line: 'The most complete test of the hypothesis'
+    span: 'In the late 1980s customers'
+    kind: source
+    claim: vax-cancellation
+  - line: 'By the mid-1980s, then, the field possessed'
+    span: 'By the mid-1980s'
+    kind: hypothesis
+    note: The dating used by the hypothesis under test.
+  - line: 'By the mid-1980s, then, the field possessed'
+    span: 'bluntly in 2001'
+    kind: reference
+    cite: schell2001
+  - line: 'The same sources record problems'
+    span: 'in the mid-1980s'
+    kind: hypothesis
+    note: The dating used by the hypothesis under test.
+  - line: 'The same sources record problems'
+    span: 'Five of them'
+    kind: enumeration
+    note: The five open problems treated in the following paragraphs.
+  - line: 'Covert and side channels come first.'
+    span: 'seL4'
+    kind: name
+    note: Name of the verified microkernel.
+  - line: 'The cost of verification comes second.'
+    span: 'seL4'
+    kind: name
+    note: Name of the verified microkernel.
+  - line: 'Usability comes fourth.'
+    span: '90 minutes'
+    kind: source
+    claim: johnny
+  - line: 'The economic claim has a strong literature'
+    span: 'by version 3'
+    kind: source
+    claim: anderson-incentives
+  # ---- Wages ---------------------------------------------------------------------------
+  - line: 'The pay claim can be checked against public data.'
+    kind: computation
+    units: U.S. dollars per year, ratios of medians, persons employed
+    conditions: 2025 national cross-industry OEWS estimates frozen in simulation/data
+    values:
+      - {pointer: /wages/estimate_years/0, decimals: 0, units: estimate year, id: oews-year}
+      - {fixed: true, note: Seven comparison rows of the wage table besides information security analysts.}
+      - {pointer: /wages/table/151212/annual_median, decimals: 0, id: sec-median}
+      - {pointer: /wages/security_median_over_all, decimals: 2, units: ratio of medians, id: sec-over-all}
+      - {pointer: /wages/table/000000/annual_median, decimals: 0, id: all-median}
+      - {pointer: /wages/security_median_over_software, decimals: 2, units: ratio of medians, id: sec-over-software}
+      - {pointer: /wages/table/151252/annual_median, decimals: 0, id: software-median}
+      - {fixed: true, note: Name of the published OEWS percentile data type.}
+      - {pointer: /wages/table/151212/annual_p90, decimals: 0, id: sec-p90}
+      - {pointer: /wages/table/151252/annual_p90, decimals: 0, id: software-p90}
+      - {pointer: /wages/table/151212/employment, decimals: 0, units: persons employed, id: sec-employment}
+  - line: '| Occupation | Employed |'
+    kind: name
+    note: Column header naming the OEWS 90th-percentile data type (P90).
+  - line: '| All occupations |'
+    kind: computation
+    units: persons employed; U.S. dollars per year; ratio of medians
+    values:
+      - {pointer: /wages/table/000000/employment, decimals: 0}
+      - {pointer: /wages/table/000000/annual_median, decimals: 0}
+      - {pointer: /wages/table/000000/annual_p90, decimals: 0}
+      - {pointer: /wages/table/000000/median_ratio_to_all_occupations, decimals: 2}
+  - line: '| Information security analysts |'
+    kind: computation
+    units: persons employed; U.S. dollars per year; ratio of medians
+    values:
+      - {pointer: /wages/table/151212/employment, decimals: 0}
+      - {pointer: /wages/table/151212/annual_median, decimals: 0}
+      - {pointer: /wages/table/151212/annual_p90, decimals: 0}
+      - {pointer: /wages/table/151212/median_ratio_to_all_occupations, decimals: 2}
+  - line: '| Software developers |'
+    kind: computation
+    units: persons employed; U.S. dollars per year; ratio of medians
+    values:
+      - {pointer: /wages/table/151252/employment, decimals: 0}
+      - {pointer: /wages/table/151252/annual_median, decimals: 0}
+      - {pointer: /wages/table/151252/annual_p90, decimals: 0}
+      - {pointer: /wages/table/151252/median_ratio_to_all_occupations, decimals: 2}
+  - line: '| Computer and information research scientists |'
+    kind: computation
+    units: persons employed; U.S. dollars per year; ratio of medians
+    values:
+      - {pointer: /wages/table/151221/employment, decimals: 0}
+      - {pointer: /wages/table/151221/annual_median, decimals: 0}
+      - {pointer: /wages/table/151221/annual_p90, decimals: 0}
+      - {pointer: /wages/table/151221/median_ratio_to_all_occupations, decimals: 2}
+  - line: '| Computer network architects |'
+    kind: computation
+    units: persons employed; U.S. dollars per year; ratio of medians
+    values:
+      - {pointer: /wages/table/151241/employment, decimals: 0}
+      - {pointer: /wages/table/151241/annual_median, decimals: 0}
+      - {pointer: /wages/table/151241/annual_p90, decimals: 0}
+      - {pointer: /wages/table/151241/median_ratio_to_all_occupations, decimals: 2}
+  - line: '| Network and computer systems administrators |'
+    kind: computation
+    units: persons employed; U.S. dollars per year; ratio of medians
+    values:
+      - {pointer: /wages/table/151244/employment, decimals: 0}
+      - {pointer: /wages/table/151244/annual_median, decimals: 0}
+      - {pointer: /wages/table/151244/annual_p90, decimals: 0}
+      - {pointer: /wages/table/151244/median_ratio_to_all_occupations, decimals: 2}
+  - line: '| Computer occupations, all other |'
+    kind: computation
+    units: persons employed; U.S. dollars per year; ratio of medians
+    values:
+      - {pointer: /wages/table/151299/employment, decimals: 0}
+      - {pointer: /wages/table/151299/annual_median, decimals: 0}
+      - {pointer: /wages/table/151299/annual_p90, decimals: 0}
+      - {pointer: /wages/table/151299/median_ratio_to_all_occupations, decimals: 2}
+  - line: '| Computer and information systems managers |'
+    kind: computation
+    units: persons employed; U.S. dollars per year; ratio of medians
+    values:
+      - {pointer: /wages/table/113021/employment, decimals: 0}
+      - {pointer: /wages/table/113021/annual_median, decimals: 0}
+      - {pointer: /wages/table/113021/annual_p90, decimals: 0}
+      - {pointer: /wages/table/113021/median_ratio_to_all_occupations, decimals: 2}
+  - line: ': National annual wages, 2025 OEWS estimates'
+    kind: computation
+    units: estimate year
+    values:
+      - {pointer: /wages/estimate_years/0, decimals: 0}
+      - {fixed: true, note: Name of the published OEWS percentile data type.}
+      - {fixed: true, note: Name of the published OEWS percentile data type (abbreviation P90).}
+  - line: 'These figures contradict the claim that security work is low-paid'
+    kind: computation
+    units: U.S. dollars per year; multiples of the 90th-percentile wage
+    conditions: claimed pay of one million dollars a month against 2025 OEWS percentiles
+    values:
+      - {fixed: true, note: The pay level named by the hypothesis (a million dollars a month).}
+      - {pointer: /wages/claimed_annual_pay, decimals: 0, units: U.S. dollars per year, id: claimed-annual}
+      - {pointer: /wages/claimed_over_security_p90, decimals: 0, units: multiple of security analysts' 90th percentile, id: claimed-over-sec-p90}
+      - {fixed: true, note: Name of the OEWS percentile data type.}
+      - {pointer: /wages/claimed_over_software_p90, decimals: 0, units: multiple of software developers' 90th percentile, id: claimed-over-software-p90}
+      - {fixed: true, note: Name of the OEWS percentile data type.}
+      - {fixed: true, note: Highest published OEWS percentile.}
+      - {pointer: /wages/estimate_years/0, decimals: 0, units: estimate year}
+      - {fixed: true, note: Period named by the hypothesis under test.}
+  - line: '| The principles of protection were known'
+    kind: hypothesis
+    note: The dating used by the hypothesis under test.
+  - line: '| Security engineers were low-paid |'
+    kind: computation
+    units: estimate year; ratio of medians
+    values:
+      - {pointer: /wages/estimate_years/0, decimals: 0, units: estimate year}
+      - {pointer: /wages/security_median_over_all, decimals: 2, units: ratio of medians}
+  - line: '| Extreme packages exist in AI'
+    kind: name
+    note: Highest published OEWS percentile.
+  - line: 'The verdict separates a defensible thesis'
+    kind: hypothesis
+    note: The dating used by the hypothesis under test.
+  # ---- Definition -------------------------------------------------------------------------
+  - line: '- **distinctions**: for any two private states'
+    kind: model
+    note: Pairwise comparison of private states in the distinction bound.
+  - line: 'Total variation has a direct operational reading.'
+    kind: model
+    note: Binary comparison and the formula (1+delta)/2; delta=0 is perfect privacy.
+  - line: 'None of the components is new.'
+    span: 'three ways'
+    kind: enumeration
+    note: The ledger, accumulation and composition sections that follow.
+  # ---- Physical coupling ---------------------------------------------------------------
+  - line: 'Hoang and colleagues built a drone'
+    span: 'three-phase'
+    kind: source
+    claim: drone-coupling
+  - line: '### Free lunches in three senses'
+    kind: enumeration
+    note: The three senses listed below the heading.
+  - line: 'Levin uses the phrase "free lunch"'
+    span: 'gives two examples'
+    kind: enumeration
+    note: The triangle and logic-gate examples described next.
+  - line: 'Levin uses the phrase "free lunch"'
+    span: 'If evolution has found two angles of a triangle, the third follows without further search, because in flat space two angles determine the third.'
+    kind: source
+    claim: levin-free-lunch
+  - line: 'Three senses of "free" should be kept apart'
+    kind: enumeration
+    note: The three senses listed below.
+  - line: '1. **Structural consequence.**'
+    span: '1. **Structural'
+    kind: structure
+    note: List item number.
+  - line: '1. **Structural consequence.**'
+    span: 'Revealing two angles'
+    kind: model
+    note: The triangle example (two angles determine the third).
+  - line: '2. **Transferred expense.**'
+    span: '2. **Transferred'
+    kind: structure
+    note: List item number.
+  - line: '3. **Incidental observation.**'
+    span: '3. **Incidental'
+    kind: structure
+    note: List item number.
+  - line: 'Suppose a panel outside a trusted enclosure'
+    kind: model
+    note: Two-mode model and closed-form Fisher-information expressions (formula constants).
+  - line: 'At $a/\sigma=0.01$ a single reading gives'
+    kind: computation
+    conditions: Gaussian two-mode model, a/sigma = 0.01, closed forms in bounded/signal.py
+    values:
+      - {pointer: /signal/snr, decimals: 2, units: signal-to-noise ratio a/sigma, id: snr}
+      - {pointer: /signal/accuracy_one_reading, scale: 100, decimals: 1, units: percent accuracy, id: acc-one}
+      - {fixed: true, note: Number of readings chosen for the illustration.}
+      - {pointer: /signal/accuracy_10000_independent, scale: 100, decimals: 1, units: percent accuracy, id: acc-10000}
+      - {fixed: true, note: Target accuracy chosen for the illustration.}
+      - {pointer: /signal/samples_needed_independent/0.9, decimals: 0, units: readings, id: n-90-indep}
+      - {fixed: true, note: Target accuracy chosen for the illustration.}
+      - {pointer: /signal/critical_correlation/0.9, sci: true, decimals: 1, units: correlation, id: rho-critical-90}
+      - {fixed: true, note: Correlation value from the grid (mantissa 10).}
+      - {fixed: true, note: Correlation value from the grid (exponent).}
+      - {pointer: /signal/ceiling_equicorrelated/0.0001, scale: 100, decimals: 1, units: percent accuracy, id: ceiling-1e-4}
+      - {fixed: true, note: Correlation value from the grid (mantissa 10).}
+      - {fixed: true, note: Correlation value from the grid (exponent).}
+      - {pointer: /signal/ceiling_equicorrelated/0.001, scale: 100, decimals: 1, units: percent accuracy, id: ceiling-1e-3}
+      - {fixed: true, note: Autoregressive coefficient from the grid.}
+      - {fixed: true, note: Target accuracy chosen for the illustration.}
+      - {pointer: /signal/samples_needed_ar1/0.9/0.9, decimals: 0, units: readings, id: n-90-ar1}
+      - {fixed: true, note: Number of Monte Carlo configurations defined in bounded/signal.py.}
+      - {pointer: /signal/monte_carlo/max_abs_z, decimals: 2, units: binomial standard errors, id: mc-max-z}
+      - {pointer: /signal/monte_carlo/trials, decimals: 0, units: trials per configuration, id: mc-trials}
+  - line: '![Accumulation of a weak binary signal'
+    kind: model
+    note: Signal-to-noise ratio of the illustration.
+  # ---- Ledger -------------------------------------------------------------------------
+  - line: 'Suppose every instruction costs a credit'
+    kind: computation
+    conditions: fresh allowance of 100 credits per process, fan-out ten, two generations
+    values:
+      - {fixed: true, note: Allowance per process in the example.}
+      - {fixed: true, note: Fan-out in the example.}
+      - {fixed: true, note: Number of generations in the example.}
+      - {pointer: /ledger/fresh_allowance_example/processes, decimals: 0, units: processes, id: fresh-processes}
+      - {pointer: /ledger/fresh_allowance_example/total_allowance_minted, decimals: 0, units: credits, id: fresh-credits}
+  - line: 'I checked both invariants by exhaustive breadth-first search'
+    kind: computation
+    conditions: exhaustive reachable-state search, ten budgets listed in run_all.py
+    values:
+      - {fixed: true, note: Number of budgets listed in run_all.py.}
+      - {fixed: true, note: Two resource dimensions of the largest vector budget.}
+      - {fixed: true, note: Budget vector (3,2), first component.}
+      - {fixed: true, note: Budget vector (3,2), second component.}
+      - {pointer: /ledger/total_states, decimals: 0, units: reachable states, id: ledger-states}
+      - {pointer: /ledger/total_transitions, decimals: 0, units: transitions, id: ledger-transitions}
+      - {fixed: true, note: Scalar budget for the history count.}
+      - {pointer: /ledger/histories_total_len12_B3, decimals: 0, units: transition histories, id: ledger-histories}
+      - {fixed: true, note: Maximum history length counted.}
+  - line: 'A checker that passes only correct rules'
+    kind: computation
+    conditions: negative controls at a budget of four units, search depth 12
+    values:
+      - {fixed: true, note: Number of broken rules defined in bounded/ledger.py.}
+      - {fixed: true, note: Budget used for the negative controls.}
+      - {pointer: /ledger/negative_controls/mint_on_delegate/violation/length, decimals: 0, units: transitions, id: shortest-witness}
+      - {pointer: /ledger/negative_controls/refund_uncertain/violation/length, decimals: 0, units: transitions, id: longest-witness}
+  - line: '| Refund an uncertain reservation without proof'
+    kind: computation
+    values: [{pointer: /ledger/negative_controls/refund_uncertain/violation/length, decimals: 0, units: transitions}]
+  - line: '| Give a child a fresh allowance'
+    kind: computation
+    values: [{pointer: /ledger/negative_controls/mint_on_delegate/violation/length, decimals: 0, units: transitions}]
+  - line: '| Settle without closing the reservation'
+    kind: computation
+    values: [{pointer: /ledger/negative_controls/settle_keeps_hold/violation/length, decimals: 0, units: transitions}]
+  - line: '| On settlement, refund the full reservation'
+    kind: computation
+    values: [{pointer: /ledger/negative_controls/settle_full_refund/violation/length, decimals: 0, units: transitions}]
+  - line: '| Let an executor exceed its reservation'
+    kind: computation
+    values: [{pointer: /ledger/negative_controls/uncapped_executor/violation/length, decimals: 0, units: transitions}]
+  - line: ': Negative controls for the ledger search'
+    kind: model
+    note: Budget used for the negative controls.
+  # ---- Allocation and composition -----------------------------------------------------
+  - line: 'Imagine a service with ten credits'
+    kind: model
+    note: Illustrative credit amounts of the hidden-balance example.
+  - line: 'A scheduler has $m$ machines.'
+    kind: model
+    note: Pairwise comparison of private states.
+  - line: '$$p^*(\delta)'
+    kind: model
+    note: Constants of the allocation formula.
+  - line: 'I checked the formula with a linear program'
+    kind: computation
+    conditions: 245 linear programs, m from two to six, seven distance limits, HiGHS via SciPy
+    values:
+      - {pointer: /frontier/instances, decimals: 0, units: linear programs, id: lp-instances}
+      - {fixed: true, note: Smallest machine count in the grid.}
+      - {fixed: true, note: Largest machine count in the grid.}
+      - {fixed: true, note: Number of distance limits in the grid.}
+      - {pointer: /frontier/max_abs_error, sci: true, decimals: 1, units: absolute error in success probability, id: lp-max-error}
+      - {pointer: /frontier/max_tv_excess, sci: true, decimals: 1, units: total-variation excess, id: lp-tv-excess}
+  - line: 'For six machines with $k=d=2$, $c = 5/6$'
+    kind: computation
+    conditions: six machines, k = d = 2, linear-program optimum and session formula
+    values:
+      - {fixed: true, note: Machine count of the example.}
+      - {fixed: true, note: Occupied and requested machines k = d = 2.}
+      - {fixed: true, note: c = 1 - C(2,2)/C(4,2) = 5/6 (numerator); recorded as /frontier/session/c.}
+      - {fixed: true, note: c = 5/6 (denominator).}
+      - {fixed: true, note: Distance limit of the example.}
+      - {pointer: /frontier/views_m6_k2_d2/exact/0.1, scale: 100, decimals: 0, units: percent guaranteed success, id: exact-0.1}
+      - {fixed: true, note: Three fixed pairs in the grouped receipt.}
+      - {pointer: /frontier/views_m6_k2_d2/three_pairs/0.1, scale: 100, decimals: 0, units: percent guaranteed success, id: pairs-0.1}
+      - {fixed: true, note: Two fixed triples in the grouped receipt.}
+      - {fixed: true, note: Index in n_1.}
+      - {fixed: true, note: Constant in the group condition.}
+      - {fixed: true, note: Constant in the group condition.}
+      - {fixed: true, note: Constant in the session formula.}
+      - {fixed: true, note: Constant in the session formula.}
+      - {fixed: true, note: Number of rounds enumerated by brute force.}
+      - {pointer: /frontier/session/max_gap_closed_vs_enumerated, sci: true, decimals: 1, units: absolute difference in total variation, id: session-gap}
+      - {fixed: true, note: Single-round distance of the example.}
+      - {pointer: /frontier/session/tv_by_rounds/10, decimals: 4, units: total variation after ten rounds, id: session-tv-10}
+      - {fixed: true, note: Number of rounds.}
+      - {fixed: true, note: Number of rounds.}
+      - {fixed: true, note: Session distance target.}
+      - {pointer: /frontier/session/p_for_session_tv_0.1_over_10_rounds, scale: 100, decimals: 2, units: percent admission probability per round, id: session-p}
+  - line: 'Billing, monitoring and audit may each want'
+    kind: model
+    note: Six machines split into halves of three.
+  - line: '**Proposition 1.** Full service'
+    span: 'Proposition 1.'
+    kind: structure
+    note: Label of the proposition.
+  - line: 'For balanced splits of $2n$ machines'
+    kind: model
+    note: Model sizes 2n and k = n-1, and the forced count of one per half.
+  - line: '**Proposition 2.** For a nonempty family'
+    span: 'Proposition 2.'
+    kind: structure
+    note: Label of the proposition.
+  - line: '*Proof.* The largest matching in the receipt class'
+    kind: model
+    note: Constants of the proof (2n machines, n-1 occupied).
+  - line: 'For six machines there are 10 balanced splits'
+    kind: computation
+    conditions: exhaustive enumeration in bounded/composition.py
+    values:
+      - {fixed: true, note: Machine count of the example.}
+      - {pointer: /composition/six_structure/splits, decimals: 0, units: balanced splits, id: six-splits}
+      - {pointer: /composition/six_structure/perfect_matchings, decimals: 0, units: perfect pairings, id: six-pairings}
+      - {fixed: true, note: Base of 2^(n-1).}
+      - {fixed: true, note: Exponent n-1.}
+      - {fixed: true, note: 2^(n-1) = 4 for n = 3; every pairing has four compatible splits in /composition/six_structure/compatible_split_counts.}
+      - {fixed: true, note: Pair of splits in the argument.}
+      - {fixed: true, note: Cell size 3-x.}
+      - {fixed: true, note: Cell size 3-x.}
+      - {fixed: true, note: Two pairings in the argument.}
+      - {fixed: true, note: At most two shared splits; /composition/six_structure/pairwise_overlap_counts has keys 1 and 2 only.}
+      - {fixed: true, note: At most two connected components (proof).}
+      - {fixed: true, note: Two colourings per component (proof).}
+      - {fixed: true, note: Uniqueness of the containing pairing (proof).}
+      - {fixed: true, note: Four compatible splits per pairing.}
+      - {fixed: true, note: Three methods in bounded/composition.py.}
+      - {fixed: true, note: Nonempty subfamilies of ten splits, 2^10 - 1.}
+      - {fixed: true, note: Family size one.}
+      - {fixed: true, note: Family size two.}
+      - {fixed: true, note: Family size three.}
+      - {fixed: true, note: Family size four.}
+      - {fixed: true, note: Family size five.}
+      - {pointer: /composition/six_workers/counts/1/full, decimals: 0, units: feasible families, id: six-1-full}
+      - {pointer: /composition/six_workers/counts/1/total, decimals: 0, units: families, id: six-1-total}
+      - {pointer: /composition/six_workers/counts/2/full, decimals: 0, units: feasible families, id: six-2-full}
+      - {pointer: /composition/six_workers/counts/2/total, decimals: 0, units: families, id: six-2-total}
+      - {pointer: /composition/six_workers/counts/3/full, decimals: 0, units: feasible families, id: six-3-full}
+      - {pointer: /composition/six_workers/counts/3/total, decimals: 0, units: families, id: six-3-total}
+      - {pointer: /composition/six_workers/counts/4/full, decimals: 0, units: feasible families, id: six-4-full}
+      - {pointer: /composition/six_workers/counts/4/total, decimals: 0, units: families, id: six-4-total}
+      - {pointer: /composition/six_workers/counts/5/full, decimals: 0, units: feasible families, id: six-5-full}
+      - {pointer: /composition/six_workers/counts/5/total, decimals: 0, units: families, id: six-5-total}
+      - {pointer: /composition/six_minimal_infeasible/3, decimals: 0, units: minimal infeasible triples, id: six-minimal}
+      - {fixed: true, note: Machine count of the second example.}
+      - {fixed: true, note: Occupied machines of the second example.}
+      - {pointer: /composition/eight_workers/counts/1/full, decimals: 0, units: feasible families, id: eight-1-full}
+      - {pointer: /composition/eight_workers/counts/2/full, decimals: 0, units: feasible families, id: eight-2-full}
+      - {pointer: /composition/eight_workers/counts/3/full, decimals: 0, units: feasible families, id: eight-3-full}
+      - {pointer: /composition/eight_workers/counts/3/total, decimals: 0, units: families, id: eight-3-total}
+      - {pointer: /composition/eight_workers/count_four/full, decimals: 0, units: feasible families, id: eight-4-full}
+      - {pointer: /composition/eight_workers/count_four/total, decimals: 0, units: families, id: eight-4-total}
+  - line: "The seed draft's example makes the loss concrete."
+    kind: computation
+    conditions: combined count report of the seed example, six machines, k = d = 2
+    values:
+      - {fixed: true, note: Number of reports in the example.}
+      - {fixed: true, note: Machine label in the first half.}
+      - {fixed: true, note: Machine label in the first half.}
+      - {fixed: true, note: Machine label in the first half.}
+      - {fixed: true, note: Machine label in the second half.}
+      - {fixed: true, note: Machine label in the second half.}
+      - {fixed: true, note: Machine label in the second half.}
+      - {fixed: true, note: Machine label in the third half.}
+      - {fixed: true, note: Machine label in the third half.}
+      - {fixed: true, note: Machine label in the third half.}
+      - {fixed: true, note: Any two of the reports; checked in /composition/worked_example/prefixes/2.}
+      - {fixed: true, note: All three reports; checked in /composition/worked_example/prefixes/3.}
+      - {pointer: /frontier/views_m6_k2_d2/composed_3/0.1, scale: 100, decimals: 0, units: percent guaranteed success, id: composed-0.1}
+      - {fixed: true, note: Distance limit.}
+      - {pointer: /frontier/views_m6_k2_d2/composed_3/0.25, scale: 100, decimals: 0, units: percent guaranteed success, id: composed-0.25}
+      - {fixed: true, note: Distance limit.}
+      - {pointer: /frontier/views_m6_k2_d2/composed_3/0.5, scale: 100, decimals: 0, units: percent guaranteed success, id: composed-0.5}
+      - {fixed: true, note: Distance limit.}
+      - {fixed: true, note: Three counts of the example.}
+  - line: '![Composition of count reports.'
+    kind: model
+    note: Example sizes (six machines, two occupied, two requested).
+  - line: 'The phenomenon is old; the criterion is the contribution.'
+    span: 'Proposition 1 concerns'
+    kind: structure
+    note: Label of the proposition.
+  - line: '| Physical | Bound what a nearby or remote observer'
+    kind: model
+    note: The accuracy threshold (1+delta)/2.
+  - line: 'The obligations that the results bear on directly'
+    span: 'Proposition 1,'
+    kind: structure
+    note: Label of the proposition.
+  # ---- Seed comparison table ------------------------------------------------------------
+  - line: '| Accuracy at $a/\sigma=0.01$, one and 10,000 readings'
+    kind: computation
+    conditions: seed values equal to this study's recomputation
+    values:
+      - {pointer: /signal/snr, decimals: 2, units: signal-to-noise ratio a/sigma}
+      - {fixed: true, note: One reading.}
+      - {fixed: true, note: Ten thousand readings.}
+      - {pointer: /signal/accuracy_one_reading, scale: 100, decimals: 1, units: percent accuracy}
+      - {pointer: /signal/accuracy_10000_independent, scale: 100, decimals: 1, units: percent accuracy}
+  - line: '| Allocation formula against linear programs'
+    kind: computation
+    values:
+      - {pointer: /frontier/instances, decimals: 0, units: linear programs}
+      - {pointer: /frontier/max_abs_error, sci: true, decimals: 1, units: absolute error in success probability}
+  - line: '| Six machines, $\delta = 0.10$'
+    kind: computation
+    conditions: seed values equal to this study's recomputation
+    values:
+      - {fixed: true, note: Machine count.}
+      - {fixed: true, note: Distance limit.}
+      - {fixed: true, note: Three fixed pairs.}
+      - {fixed: true, note: Two fixed triples.}
+      - {pointer: /frontier/views_m6_k2_d2/exact/0.1, scale: 100, decimals: 0, units: percent guaranteed success}
+      - {pointer: /frontier/views_m6_k2_d2/three_pairs/0.1, scale: 100, decimals: 0, units: percent guaranteed success}
+      - {pointer: /frontier/views_m6_k2_d2/two_triples/0.1, scale: 100, decimals: 0, units: percent guaranteed success}
+  - line: '| Ten-round distance; per-round admission'
+    kind: computation
+    conditions: seed values equal to this study's recomputation
+    values:
+      - {fixed: true, note: Number of rounds.}
+      - {fixed: true, note: Session distance target.}
+      - {pointer: /frontier/session/tv_by_rounds/10, decimals: 4, units: total variation after ten rounds}
+      - {pointer: /frontier/session/p_for_session_tv_0.1_over_10_rounds, scale: 100, decimals: 2, units: percent admission probability per round}
+      - {fixed: true, note: Rounds enumerated by brute force.}
+  - line: '| Feasible families of one to five reports'
+    kind: computation
+    conditions: seed values equal to this study's recomputation
+    values:
+      - {fixed: true, note: Smallest family size.}
+      - {fixed: true, note: Largest family size.}
+      - {pointer: /composition/six_workers/counts/1/full, decimals: 0, units: feasible families}
+      - {pointer: /composition/six_workers/counts/2/full, decimals: 0, units: feasible families}
+      - {pointer: /composition/six_workers/counts/3/full, decimals: 0, units: feasible families}
+      - {pointer: /composition/six_workers/counts/4/full, decimals: 0, units: feasible families}
+      - {pointer: /composition/six_workers/counts/5/full, decimals: 0, units: feasible families}
+      - {fixed: true, note: Three methods in bounded/composition.py.}
+  - line: '| Eight machines, feasible triples'
+    kind: computation
+    conditions: seed values equal to this study's recomputation
+    values:
+      - {fixed: true, note: Machine count.}
+      - {pointer: /composition/eight_workers/counts/3/full, decimals: 0, units: feasible families}
+      - {pointer: /composition/eight_workers/counts/3/total, decimals: 0, units: families}
+      - {pointer: /composition/eight_workers/count_four/full, decimals: 0, units: feasible families}
+      - {pointer: /composition/eight_workers/count_four/total, decimals: 0, units: families}
+  - line: '| Refunding an uncertain reservation |'
+    kind: computation
+    values: [{pointer: /ledger/negative_controls/refund_uncertain/violation/length, decimals: 0, units: transitions}]
+  - line: 'Against the hypothesis, the results cut both ways.'
+    kind: hypothesis
+    note: The dating used by the hypothesis under test.
+  - line: 'Code, frozen data and the execution record'
+    span: 'the 2025 national'
+    kind: computation
+    values: [{pointer: /wages/estimate_years/0, decimals: 0, units: estimate year}]
+  - line: 'Code, frozen data and the execution record'
+    span: 'on 13 December 2026'
+    kind: provenance
+    pointer: /wages/fetched_at_utc

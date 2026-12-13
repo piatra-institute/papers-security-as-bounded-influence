@@ -1,0 +1,12 @@
+{
+ "files": {
+  "bls_oews_national.json": {
+   "endpoint": "https://api.bls.gov/publicAPI/v1/timeseries/data/",
+   "fetch_script": "fetch_bls.py",
+   "fetched_at_utc": "2026-12-13T12:03:36Z",
+   "licence": "Public domain (U.S. federal government work)",
+   "sha256": "8173ea7f2c7804a4db76ae0dc387abcebc172700a30dda16c579fda67342d8ae",
+   "source": "U.S. Bureau of Labor Statistics, Occupational Employment and Wage Statistics (OEWS), national cross-industry estimates"
+  }
+ }
+}

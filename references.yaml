@@ -1,0 +1,1328 @@
+# CSL references with stable IDs; identity checks and inspected passages are recorded in sources.md.
+references:
+  [
+    {
+      "id": "anderson1972",
+      "type": "report",
+      "title": "Computer Security Technology Planning Study",
+      "author": [
+        {
+          "family": "Anderson",
+          "given": "James P."
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            1972,
+            10
+          ]
+        ]
+      },
+      "number": "ESD-TR-73-51",
+      "volume": "II",
+      "publisher": "Deputy for Command and Management Systems, HQ Electronic Systems Division (AFSC)",
+      "publisher-place": "L. G. Hanscom Field, Bedford, MA",
+      "URL": "https://csrc.nist.gov/files/pubs/conference/1998/10/08/proceedings-of-the-21st-nissc-1998/final/docs/early-cs-papers/ande72.pdf",
+      "note": "Volume II of a two-volume report; prepared by James P. Anderson & Co. under contract F19628-72-C-0198"
+    },
+    {
+      "id": "anderson2001",
+      "type": "paper-conference",
+      "title": "Why information security is hard: an economic perspective",
+      "author": [
+        {
+          "family": "Anderson",
+          "given": "Ross"
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2001
+          ]
+        ]
+      },
+      "container-title": "Seventeenth Annual Computer Security Applications Conference",
+      "event-place": "New Orleans, LA, USA",
+      "publisher": "IEEE Computer Society",
+      "page": "358-365",
+      "DOI": "10.1109/ACSAC.2001.991552",
+      "URL": "https://www.cl.cam.ac.uk/ftp/users/rja14/econ.pdf"
+    },
+    {
+      "id": "anderson2006",
+      "type": "article-journal",
+      "title": "The Economics of Information Security",
+      "author": [
+        {
+          "family": "Anderson",
+          "given": "Ross"
+        },
+        {
+          "family": "Moore",
+          "given": "Tyler"
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2006,
+            10,
+            27
+          ]
+        ]
+      },
+      "container-title": "Science",
+      "volume": "314",
+      "issue": "5799",
+      "page": "610-613",
+      "DOI": "10.1126/science.1130992",
+      "URL": "https://www.cl.cam.ac.uk/archive/rja14/Papers/econ_science.pdf"
+    },
+    {
+      "id": "angel2020",
+      "type": "paper-conference",
+      "title": "Private resource allocators and their applications",
+      "author": [
+        {
+          "family": "Angel",
+          "given": "Sebastian"
+        },
+        {
+          "family": "Kannan",
+          "given": "Sampath"
+        },
+        {
+          "family": "Ratliff",
+          "given": "Zachary"
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2020,
+            5
+          ]
+        ]
+      },
+      "container-title": "2020 IEEE Symposium on Security and Privacy (SP)",
+      "event-place": "San Francisco, CA, USA",
+      "publisher": "IEEE",
+      "page": "372-391",
+      "DOI": "10.1109/SP40000.2020.00065",
+      "URL": "https://ieeexplore.ieee.org/ielx7/9144328/9152199/09152764.pdf"
+    },
+    {
+      "id": "banga1999",
+      "type": "paper-conference",
+      "title": "Resource Containers: A New Facility for Resource Management in Server Systems",
+      "author": [
+        {
+          "family": "Banga",
+          "given": "Gaurav"
+        },
+        {
+          "family": "Druschel",
+          "given": "Peter"
+        },
+        {
+          "family": "Mogul",
+          "given": "Jeffrey C."
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            1999,
+            2
+          ]
+        ]
+      },
+      "container-title": "3rd Symposium on Operating Systems Design and Implementation (OSDI 99)",
+      "event-place": "New Orleans, LA",
+      "publisher": "USENIX Association",
+      "URL": "https://www.usenix.org/conference/osdi-99/resource-containers-new-facility-resource-management-server-systems"
+    },
+    {
+      "id": "berut2012",
+      "type": "article-journal",
+      "title": "Experimental verification of Landauer's principle linking information and thermodynamics",
+      "author": [
+        {
+          "family": "Bérut",
+          "given": "Antoine"
+        },
+        {
+          "family": "Arakelyan",
+          "given": "Artak"
+        },
+        {
+          "family": "Petrosyan",
+          "given": "Artyom"
+        },
+        {
+          "family": "Ciliberto",
+          "given": "Sergio"
+        },
+        {
+          "family": "Dillenschneider",
+          "given": "Raoul"
+        },
+        {
+          "family": "Lutz",
+          "given": "Eric"
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2012,
+            3
+          ]
+        ]
+      },
+      "container-title": "Nature",
+      "volume": "483",
+      "issue": "7388",
+      "page": "187-189",
+      "DOI": "10.1038/nature10872"
+    },
+    {
+      "id": "bls2025",
+      "type": "dataset",
+      "title": "Occupational Employment and Wage Statistics: national cross-industry estimates, 2025",
+      "author": [
+        {
+          "literal": "U.S. Bureau of Labor Statistics"
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2026
+          ]
+        ]
+      },
+      "publisher": "U.S. Department of Labor",
+      "URL": "https://www.bls.gov/oes/",
+      "note": "Retrieved through the BLS Public Data API, version 1, on 13 December 2026"
+    },
+    {
+      "id": "clarkson2010",
+      "type": "article-journal",
+      "title": "Hyperproperties",
+      "author": [
+        {
+          "family": "Clarkson",
+          "given": "Michael R."
+        },
+        {
+          "family": "Schneider",
+          "given": "Fred B."
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2010,
+            9,
+            20
+          ]
+        ]
+      },
+      "container-title": "Journal of Computer Security",
+      "volume": "18",
+      "issue": "6",
+      "page": "1157-1210",
+      "DOI": "10.3233/JCS-2009-0393"
+    },
+    {
+      "id": "dobkin1979",
+      "type": "article-journal",
+      "title": "Secure databases: protection against user influence",
+      "author": [
+        {
+          "family": "Dobkin",
+          "given": "David"
+        },
+        {
+          "family": "Jones",
+          "given": "Anita K."
+        },
+        {
+          "family": "Lipton",
+          "given": "Richard J."
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            1979,
+            3
+          ]
+        ]
+      },
+      "container-title": "ACM Transactions on Database Systems",
+      "volume": "4",
+      "issue": "1",
+      "page": "97-106",
+      "DOI": "10.1145/320064.320068"
+    },
+    {
+      "id": "ge2019",
+      "type": "paper-conference",
+      "title": "Time Protection: The Missing OS Abstraction",
+      "author": [
+        {
+          "family": "Ge",
+          "given": "Qian"
+        },
+        {
+          "family": "Yarom",
+          "given": "Yuval"
+        },
+        {
+          "family": "Chothia",
+          "given": "Tom"
+        },
+        {
+          "family": "Heiser",
+          "given": "Gernot"
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2019,
+            3,
+            25
+          ]
+        ]
+      },
+      "container-title": "Proceedings of the Fourteenth EuroSys Conference 2019",
+      "event-place": "Dresden, Germany",
+      "publisher": "ACM",
+      "page": "1-17",
+      "DOI": "10.1145/3302424.3303976",
+      "URL": "https://pure-oai.bham.ac.uk/ws/files/58262349/Time_Protection.pdf"
+    },
+    {
+      "id": "goguen1982",
+      "type": "paper-conference",
+      "title": "Security Policies and Security Models",
+      "author": [
+        {
+          "family": "Goguen",
+          "given": "Joseph A."
+        },
+        {
+          "family": "Meseguer",
+          "given": "José"
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            1982,
+            4
+          ]
+        ]
+      },
+      "container-title": "1982 IEEE Symposium on Security and Privacy",
+      "event-place": "Oakland, CA, USA",
+      "publisher": "IEEE",
+      "page": "11-20",
+      "DOI": "10.1109/SP.1982.10014",
+      "URL": "https://www.cs.purdue.edu/homes/ninghui/readings/AccessControl/goguen_meseguer_82.pdf"
+    },
+    {
+      "id": "hardy1988",
+      "type": "article-journal",
+      "title": "The Confused Deputy (or why capabilities might have been invented)",
+      "author": [
+        {
+          "family": "Hardy",
+          "given": "Norm"
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            1988,
+            10
+          ]
+        ]
+      },
+      "container-title": "ACM SIGOPS Operating Systems Review",
+      "volume": "22",
+      "issue": "4",
+      "page": "36-38",
+      "DOI": "10.1145/54289.871709"
+    },
+    {
+      "id": "hoang2024",
+      "type": "paper-conference",
+      "title": "Autonomous Overhead Powerline Recharging for Uninterrupted Drone Operations",
+      "author": [
+        {
+          "family": "Hoang",
+          "given": "Viet Duong"
+        },
+        {
+          "family": "Falk Nyboe",
+          "given": "Frederik"
+        },
+        {
+          "family": "Malle",
+          "given": "Nicolaj Haarhøj"
+        },
+        {
+          "family": "Ebeid",
+          "given": "Emad"
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2024,
+            5,
+            13
+          ]
+        ]
+      },
+      "container-title": "2024 IEEE International Conference on Robotics and Automation (ICRA)",
+      "event-place": "Yokohama, Japan",
+      "publisher": "IEEE",
+      "page": "13551-13557",
+      "DOI": "10.1109/ICRA57147.2024.10611522",
+      "URL": "https://arxiv.org/abs/2403.06533"
+    },
+    {
+      "id": "karger1974",
+      "type": "report",
+      "title": "Multics Security Evaluation: Vulnerability Analysis",
+      "author": [
+        {
+          "family": "Karger",
+          "given": "Paul A."
+        },
+        {
+          "family": "Schell",
+          "given": "Roger R."
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            1974,
+            6
+          ]
+        ]
+      },
+      "number": "ESD-TR-74-193",
+      "volume": "II",
+      "publisher": "Information Systems Technology Applications Office, Deputy for Command and Management Systems, Electronic Systems Division (AFSC)",
+      "publisher-place": "L. G. Hanscom AFB, MA",
+      "URL": "https://csrc.nist.gov/files/pubs/conference/1998/10/08/proceedings-of-the-21st-nissc-1998/final/docs/early-cs-papers/karg74.pdf"
+    },
+    {
+      "id": "karger1990",
+      "type": "paper-conference",
+      "title": "A VMM security kernel for the VAX architecture",
+      "author": [
+        {
+          "family": "Karger",
+          "given": "Paul A."
+        },
+        {
+          "family": "Zurko",
+          "given": "Mary Ellen"
+        },
+        {
+          "family": "Bonin",
+          "given": "Douglas W."
+        },
+        {
+          "family": "Mason",
+          "given": "Andrew H."
+        },
+        {
+          "family": "Kahn",
+          "given": "Clifford E."
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            1990,
+            5
+          ]
+        ]
+      },
+      "container-title": "Proceedings. 1990 IEEE Computer Society Symposium on Research in Security and Privacy",
+      "event-place": "Oakland, CA, USA",
+      "publisher": "IEEE",
+      "page": "2-19",
+      "DOI": "10.1109/RISP.1990.63834",
+      "URL": "https://www.read.seas.harvard.edu/~kohler/class/aosref/karger90vmm.pdf"
+    },
+    {
+      "id": "karger1991",
+      "type": "article-journal",
+      "title": "A retrospective on the VAX VMM security kernel",
+      "author": [
+        {
+          "family": "Karger",
+          "given": "Paul A."
+        },
+        {
+          "family": "Zurko",
+          "given": "Mary Ellen"
+        },
+        {
+          "family": "Bonin",
+          "given": "Douglas W."
+        },
+        {
+          "family": "Mason",
+          "given": "Andrew H."
+        },
+        {
+          "family": "Kahn",
+          "given": "Clifford E."
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            1991,
+            11
+          ]
+        ]
+      },
+      "container-title": "IEEE Transactions on Software Engineering",
+      "volume": "17",
+      "issue": "11",
+      "page": "1147-1165",
+      "DOI": "10.1109/32.106971"
+    },
+    {
+      "id": "karger2002",
+      "type": "paper-conference",
+      "title": "Thirty years later: lessons from the Multics security evaluation",
+      "author": [
+        {
+          "family": "Karger",
+          "given": "Paul A."
+        },
+        {
+          "family": "Schell",
+          "given": "Roger R."
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2002
+          ]
+        ]
+      },
+      "container-title": "18th Annual Computer Security Applications Conference, 2002. Proceedings.",
+      "event-title": "Eighteenth Annual Computer Security Applications Conference",
+      "event-place": "Las Vegas, NV, USA",
+      "publisher": "IEEE Computer Society",
+      "page": "119-126",
+      "DOI": "10.1109/CSAC.2002.1176285",
+      "URL": "https://www.acsac.org/2002/papers/classic-multics.pdf"
+    },
+    {
+      "id": "kawamoto2017",
+      "type": "article-journal",
+      "title": "On the Compositionality of Quantitative Information Flow",
+      "author": [
+        {
+          "family": "Kawamoto",
+          "given": "Yusuke"
+        },
+        {
+          "family": "Chatzikokolakis",
+          "given": "Konstantinos"
+        },
+        {
+          "family": "Palamidessi",
+          "given": "Catuscia"
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2017,
+            8,
+            15
+          ]
+        ]
+      },
+      "container-title": "Logical Methods in Computer Science",
+      "volume": "13",
+      "issue": "3",
+      "number": "11",
+      "page": "1-31",
+      "DOI": "10.23638/LMCS-13(3:11)2017",
+      "URL": "https://lmcs.episciences.org/3860"
+    },
+    {
+      "id": "klein2009",
+      "type": "paper-conference",
+      "title": "seL4: formal verification of an OS kernel",
+      "author": [
+        {
+          "family": "Klein",
+          "given": "Gerwin"
+        },
+        {
+          "family": "Elphinstone",
+          "given": "Kevin"
+        },
+        {
+          "family": "Heiser",
+          "given": "Gernot"
+        },
+        {
+          "family": "Andronick",
+          "given": "June"
+        },
+        {
+          "family": "Cock",
+          "given": "David"
+        },
+        {
+          "family": "Derrin",
+          "given": "Philip"
+        },
+        {
+          "family": "Elkaduwe",
+          "given": "Dhammika"
+        },
+        {
+          "family": "Engelhardt",
+          "given": "Kai"
+        },
+        {
+          "family": "Kolanski",
+          "given": "Rafal"
+        },
+        {
+          "family": "Norrish",
+          "given": "Michael"
+        },
+        {
+          "family": "Sewell",
+          "given": "Thomas"
+        },
+        {
+          "family": "Tuch",
+          "given": "Harvey"
+        },
+        {
+          "family": "Winwood",
+          "given": "Simon"
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2009,
+            10,
+            11
+          ]
+        ]
+      },
+      "container-title": "Proceedings of the ACM SIGOPS 22nd Symposium on Operating Systems Principles",
+      "event-place": "Big Sky, MT, USA",
+      "publisher": "ACM",
+      "page": "207-220",
+      "DOI": "10.1145/1629575.1629596",
+      "URL": "https://www.sigops.org/s/conferences/sosp/2009/papers/klein-sosp09.pdf"
+    },
+    {
+      "id": "kocher1996",
+      "type": "paper-conference",
+      "title": "Timing Attacks on Implementations of Diffie-Hellman, RSA, DSS, and Other Systems",
+      "author": [
+        {
+          "family": "Kocher",
+          "given": "Paul C."
+        }
+      ],
+      "editor": [
+        {
+          "family": "Koblitz",
+          "given": "Neal"
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            1996
+          ]
+        ]
+      },
+      "container-title": "Advances in Cryptology: CRYPTO '96",
+      "collection-title": "Lecture Notes in Computer Science",
+      "publisher": "Springer Berlin Heidelberg",
+      "page": "104-113",
+      "DOI": "10.1007/3-540-68697-5_9"
+    },
+    {
+      "id": "kocher2019",
+      "type": "paper-conference",
+      "title": "Spectre Attacks: Exploiting Speculative Execution",
+      "author": [
+        {
+          "family": "Kocher",
+          "given": "Paul"
+        },
+        {
+          "family": "Horn",
+          "given": "Jann"
+        },
+        {
+          "family": "Fogh",
+          "given": "Anders"
+        },
+        {
+          "family": "Genkin",
+          "given": "Daniel"
+        },
+        {
+          "family": "Gruss",
+          "given": "Daniel"
+        },
+        {
+          "family": "Haas",
+          "given": "Werner"
+        },
+        {
+          "family": "Hamburg",
+          "given": "Mike"
+        },
+        {
+          "family": "Lipp",
+          "given": "Moritz"
+        },
+        {
+          "family": "Mangard",
+          "given": "Stefan"
+        },
+        {
+          "family": "Prescher",
+          "given": "Thomas"
+        },
+        {
+          "family": "Schwarz",
+          "given": "Michael"
+        },
+        {
+          "family": "Yarom",
+          "given": "Yuval"
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2019,
+            5
+          ]
+        ]
+      },
+      "container-title": "2019 IEEE Symposium on Security and Privacy (SP)",
+      "event-place": "San Francisco, CA, USA",
+      "publisher": "IEEE",
+      "page": "1-19",
+      "DOI": "10.1109/SP.2019.00002"
+    },
+    {
+      "id": "lampson1973",
+      "type": "article-journal",
+      "title": "A note on the confinement problem",
+      "author": [
+        {
+          "family": "Lampson",
+          "given": "Butler W."
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            1973,
+            10
+          ]
+        ]
+      },
+      "container-title": "Communications of the ACM",
+      "volume": "16",
+      "issue": "10",
+      "page": "613-615",
+      "DOI": "10.1145/362375.362389",
+      "URL": "https://www.microsoft.com/en-us/research/wp-content/uploads/2016/02/acrobat-24.pdf"
+    },
+    {
+      "id": "landauer1961",
+      "type": "article-journal",
+      "title": "Irreversibility and Heat Generation in the Computing Process",
+      "author": [
+        {
+          "family": "Landauer",
+          "given": "Rolf"
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            1961,
+            7
+          ]
+        ]
+      },
+      "container-title": "IBM Journal of Research and Development",
+      "volume": "5",
+      "issue": "3",
+      "page": "183-191",
+      "DOI": "10.1147/rd.53.0183"
+    },
+    {
+      "id": "levin2026",
+      "type": "article-journal",
+      "title": "Ingressing Minds: Causal, Non-Physical Patterns In-Form Natural, Synthetic, and Hybrid Embodiments",
+      "author": [
+        {
+          "family": "Levin",
+          "given": "Michael"
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2026,
+            9,
+            9
+          ]
+        ]
+      },
+      "container-title": "Philosophies",
+      "volume": "11",
+      "issue": "5",
+      "page": "161",
+      "DOI": "10.3390/philosophies11050161",
+      "URL": "https://www.mdpi.com/2409-9287/11/5/161"
+    },
+    {
+      "id": "lipner2012",
+      "type": "article-journal",
+      "title": "Lessons from VAX/SVS for High-Assurance VM Systems",
+      "author": [
+        {
+          "family": "Lipner",
+          "given": "Steve"
+        },
+        {
+          "family": "Jaeger",
+          "given": "Trent"
+        },
+        {
+          "family": "Zurko",
+          "given": "Mary Ellen"
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2012,
+            11
+          ]
+        ]
+      },
+      "container-title": "IEEE Security & Privacy",
+      "volume": "10",
+      "issue": "6",
+      "page": "26-35",
+      "URL": "https://www.cs.ucr.edu/~trentj/papers/ieee-sp-vaxvmm.pdf"
+    },
+    {
+      "id": "lipner2015",
+      "type": "article-journal",
+      "title": "The Birth and Death of the Orange Book",
+      "author": [
+        {
+          "family": "Lipner",
+          "given": "Steven B."
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2015,
+            4
+          ]
+        ]
+      },
+      "container-title": "IEEE Annals of the History of Computing",
+      "volume": "37",
+      "issue": "2",
+      "page": "19-31",
+      "DOI": "10.1109/MAHC.2015.27"
+    },
+    {
+      "id": "lovasz2009",
+      "type": "book",
+      "title": "Matching Theory",
+      "author": [
+        {
+          "family": "Lovász",
+          "given": "László"
+        },
+        {
+          "family": "Plummer",
+          "given": "Michael D."
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2009
+          ]
+        ]
+      },
+      "original-date": {
+        "date-parts": [
+          [
+            1986
+          ]
+        ]
+      },
+      "publisher": "American Mathematical Society",
+      "publisher-place": "Providence, RI",
+      "collection-title": "AMS Chelsea Publishing",
+      "DOI": "10.1090/chel/367",
+      "ISBN": "9780821847596"
+    },
+    {
+      "id": "mantel2002",
+      "type": "paper-conference",
+      "title": "On the composition of secure systems",
+      "author": [
+        {
+          "family": "Mantel",
+          "given": "Heiko"
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2002
+          ]
+        ]
+      },
+      "container-title": "Proceedings 2002 IEEE Symposium on Security and Privacy",
+      "event-place": "Berkeley, CA, USA",
+      "publisher": "IEEE Computer Society",
+      "page": "88-101",
+      "DOI": "10.1109/SECPRI.2002.1004364"
+    },
+    {
+      "id": "mccullough1987",
+      "type": "paper-conference",
+      "title": "Specifications for Multi-Level Security and a Hook-Up",
+      "author": [
+        {
+          "family": "McCullough",
+          "given": "Daryl"
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            1987,
+            4
+          ]
+        ]
+      },
+      "container-title": "1987 IEEE Symposium on Security and Privacy",
+      "event-place": "Oakland, CA, USA",
+      "publisher": "IEEE",
+      "page": "161",
+      "DOI": "10.1109/SP.1987.10009"
+    },
+    {
+      "id": "mccullough1988",
+      "type": "paper-conference",
+      "title": "Noninterference and the composability of security properties",
+      "author": [
+        {
+          "family": "McCullough",
+          "given": "Daryl"
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            1988
+          ]
+        ]
+      },
+      "container-title": "Proceedings. 1988 IEEE Symposium on Security and Privacy",
+      "event-place": "Oakland, CA, USA",
+      "publisher": "IEEE Computer Society Press",
+      "page": "177-186",
+      "DOI": "10.1109/SECPRI.1988.8110"
+    },
+    {
+      "id": "murray2013",
+      "type": "paper-conference",
+      "title": "seL4: From General Purpose to a Proof of Information Flow Enforcement",
+      "author": [
+        {
+          "family": "Murray",
+          "given": "Toby"
+        },
+        {
+          "family": "Matichuk",
+          "given": "Daniel"
+        },
+        {
+          "family": "Brassil",
+          "given": "Matthew"
+        },
+        {
+          "family": "Gammie",
+          "given": "Peter"
+        },
+        {
+          "family": "Bourke",
+          "given": "Timothy"
+        },
+        {
+          "family": "Seefried",
+          "given": "Sean"
+        },
+        {
+          "family": "Lewis",
+          "given": "Corey"
+        },
+        {
+          "family": "Gao",
+          "given": "Xin"
+        },
+        {
+          "family": "Klein",
+          "given": "Gerwin"
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2013,
+            5
+          ]
+        ]
+      },
+      "container-title": "2013 IEEE Symposium on Security and Privacy",
+      "event-place": "Berkeley, CA, USA",
+      "publisher": "IEEE",
+      "page": "415-429",
+      "DOI": "10.1109/SP.2013.35",
+      "URL": "https://trustworthy.systems/publications/nicta_full_text/6464.pdf"
+    },
+    {
+      "id": "rajunas1986",
+      "type": "paper-conference",
+      "title": "Security in KeyKOS",
+      "author": [
+        {
+          "family": "Rajunas",
+          "given": "S. A."
+        },
+        {
+          "family": "Hardy",
+          "given": "Norman"
+        },
+        {
+          "family": "Bomberger",
+          "given": "Allen C."
+        },
+        {
+          "family": "Frantz",
+          "given": "William S."
+        },
+        {
+          "family": "Landau",
+          "given": "Charles R."
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            1986,
+            4
+          ]
+        ]
+      },
+      "container-title": "1986 IEEE Symposium on Security and Privacy",
+      "event-place": "Oakland, CA, USA",
+      "publisher": "IEEE",
+      "page": "78",
+      "DOI": "10.1109/SP.1986.10000"
+    },
+    {
+      "id": "rassouli2020",
+      "type": "article-journal",
+      "title": "Optimal Utility-Privacy Trade-Off With Total Variation Distance as a Privacy Measure",
+      "author": [
+        {
+          "family": "Rassouli",
+          "given": "Borzoo"
+        },
+        {
+          "family": "Gündüz",
+          "given": "Deniz"
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2020
+          ]
+        ]
+      },
+      "container-title": "IEEE Transactions on Information Forensics and Security",
+      "volume": "15",
+      "page": "594-603",
+      "DOI": "10.1109/TIFS.2019.2903658",
+      "URL": "https://arxiv.org/abs/1801.02505"
+    },
+    {
+      "id": "saltzer1975",
+      "type": "article-journal",
+      "title": "The protection of information in computer systems",
+      "author": [
+        {
+          "family": "Saltzer",
+          "given": "Jerome H."
+        },
+        {
+          "family": "Schroeder",
+          "given": "Michael D."
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            1975
+          ]
+        ]
+      },
+      "container-title": "Proceedings of the IEEE",
+      "volume": "63",
+      "issue": "9",
+      "page": "1278-1308",
+      "DOI": "10.1109/PROC.1975.9939",
+      "URL": "https://www.mit.edu/~Saltzer/publications/protection/"
+    },
+    {
+      "id": "schell2001",
+      "type": "paper-conference",
+      "title": "Information security: science, pseudoscience, and flying pigs",
+      "author": [
+        {
+          "family": "Schell",
+          "given": "Roger R."
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2001
+          ]
+        ]
+      },
+      "container-title": "Seventeenth Annual Computer Security Applications Conference",
+      "event-place": "New Orleans, LA, USA",
+      "publisher": "IEEE Computer Society",
+      "page": "205-216",
+      "DOI": "10.1109/ACSAC.2001.991537",
+      "URL": "https://www.acsac.org/2001/papers/146.pdf"
+    },
+    {
+      "id": "shamir1979",
+      "type": "article-journal",
+      "title": "How to share a secret",
+      "author": [
+        {
+          "family": "Shamir",
+          "given": "Adi"
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            1979,
+            11
+          ]
+        ]
+      },
+      "container-title": "Communications of the ACM",
+      "volume": "22",
+      "issue": "11",
+      "page": "612-613",
+      "DOI": "10.1145/359168.359176"
+    },
+    {
+      "id": "smith2009",
+      "type": "paper-conference",
+      "title": "On the Foundations of Quantitative Information Flow",
+      "author": [
+        {
+          "family": "Smith",
+          "given": "Geoffrey"
+        }
+      ],
+      "editor": [
+        {
+          "family": "de Alfaro",
+          "given": "Luca"
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2009
+          ]
+        ]
+      },
+      "container-title": "Foundations of Software Science and Computational Structures",
+      "collection-title": "Lecture Notes in Computer Science",
+      "volume": "5504",
+      "publisher": "Springer Berlin Heidelberg",
+      "page": "288-302",
+      "DOI": "10.1007/978-3-642-00596-1_21"
+    },
+    {
+      "id": "tcsec1985",
+      "type": "report",
+      "title": "Department of Defense Trusted Computer System Evaluation Criteria",
+      "author": [
+        {
+          "literal": "Department of Defense"
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            1985,
+            12,
+            26
+          ]
+        ]
+      },
+      "number": "DoD 5200.28-STD",
+      "publisher": "Department of Defense",
+      "URL": "https://csrc.nist.gov/files/pubs/conference/1998/10/08/proceedings-of-the-21st-nissc-1998/final/docs/early-cs-papers/dod85.pdf"
+    },
+    {
+      "id": "vaneck1985",
+      "type": "article-journal",
+      "title": "Electromagnetic radiation from video display units: An eavesdropping risk?",
+      "author": [
+        {
+          "family": "van Eck",
+          "given": "Wim"
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            1985,
+            12
+          ]
+        ]
+      },
+      "container-title": "Computers & Security",
+      "volume": "4",
+      "issue": "4",
+      "page": "269-286",
+      "DOI": "10.1016/0167-4048(85)90046-X"
+    },
+    {
+      "id": "wang2022",
+      "type": "paper-conference",
+      "title": "Hertzbleed: Turning Power Side-Channel Attacks Into Remote Timing Attacks on x86",
+      "author": [
+        {
+          "family": "Wang",
+          "given": "Yingchen"
+        },
+        {
+          "family": "Paccagnella",
+          "given": "Riccardo"
+        },
+        {
+          "family": "He",
+          "given": "Elizabeth Tang"
+        },
+        {
+          "family": "Shacham",
+          "given": "Hovav"
+        },
+        {
+          "family": "Fletcher",
+          "given": "Christopher W."
+        },
+        {
+          "family": "Kohlbrenner",
+          "given": "David"
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            2022,
+            8
+          ]
+        ]
+      },
+      "container-title": "31st USENIX Security Symposium (USENIX Security 22)",
+      "event-place": "Boston, MA",
+      "publisher": "USENIX Association",
+      "page": "679-697",
+      "ISBN": "978-1-939133-31-1",
+      "URL": "https://www.usenix.org/conference/usenixsecurity22/presentation/wang-yingchen"
+    },
+    {
+      "id": "whitten1999",
+      "type": "paper-conference",
+      "title": "Why Johnny Can't Encrypt: A Usability Evaluation of PGP 5.0",
+      "author": [
+        {
+          "family": "Whitten",
+          "given": "Alma"
+        },
+        {
+          "family": "Tygar",
+          "given": "J. D."
+        }
+      ],
+      "issued": {
+        "date-parts": [
+          [
+            1999,
+            8
+          ]
+        ]
+      },
+      "container-title": "8th USENIX Security Symposium (USENIX Security 99)",
+      "event-place": "Washington, D.C.",
+      "publisher": "USENIX Association",
+      "URL": "https://www.usenix.org/conference/8th-usenix-security-symposium/why-johnny-cant-encrypt-usability-evaluation-pgp-50"
+    }
+  ]

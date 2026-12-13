@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: If you use this work, please cite it as below.
+title: 'Security as Bounded Influence: From Physical Coupling to Application Intent'
+authors:
+- name: PIATRA Institute
+date-released: '2026-12-01'
+url: https://piatra.institute/papers/security-as-bounded-influence.pdf
+repository-code: https://github.com/piatra-institute/papers-security-as-bounded-influence
+abstract: 'A common complaint holds that secure software was a solved problem by the mid-1980s and that later insecurity reflects incentives and pay, not missing knowledge. I test it against primary sources and public wage data, then propose a definition of security and check its consequences by exact computation. The sources support part of the thesis: the reference monitor, the design principles and a kernel built for the highest evaluation class all existed, and that kernel was cancelled for business reasons. They do not show it solved: covert channels, the cost of verification, networking, usability and composition stayed open. The pay claim fails: in 2025 the median information security analyst earned 2.53 times the median of all occupations. I define security as the capacity to bound the consequences other systems can extract from interaction, including unintended ones, so that incidental physical coupling counts as interaction. Three results follow. A ledger that conserves budget across delegation passes an exhaustive search of 34,152 states, while five plausible shortcuts fail within 4 transitions. A signal at 1% of the noise, invisible in a single reading, is recovered from independent readings, but a correlation of $10^{-4}$ between readings caps accuracy at 84.1%. Count reports that are each perfectly private can jointly reveal everything: full private service is possible exactly when some receipt class has transversal number above the occupancy, and for balanced splits a pairing criterion decides it. A layered architecture from firmware to application is stated as untested obligations and falsifiable claims.'
+preferred-citation:
+  type: article
+  title: 'Security as Bounded Influence: From Physical Coupling to Application Intent'
+  authors:
+  - name: PIATRA Institute
+  date-published: '2026-12-01'
+  url: https://piatra.institute/papers/security-as-bounded-influence.pdf
+  repository-code: https://github.com/piatra-institute/papers-security-as-bounded-influence

@@ -1,0 +1,48 @@
+{
+  "schema": 1,
+  "id": "checks",
+  "started": "2026-12-13T12:12:08.074786+00:00",
+  "finished": "2026-12-13T12:12:12.118587+00:00",
+  "command": [
+    "uv",
+    "run",
+    "python",
+    "run_all.py"
+  ],
+  "cwd": "simulation",
+  "runtime": {
+    "scope": "recorder",
+    "python": "3.14.3 (main, Mar 25 2026, 03:28:18) [Clang 22.1.1 ]",
+    "platform": "macOS-15.1-arm64-arm-64bit-Mach-O"
+  },
+  "execution_result": null,
+  "execution": {
+    "status": "PASS",
+    "exit_code": 0,
+    "detail": "command completed"
+  },
+  "input_scope": "execution-v1",
+  "additional_inputs": [
+    "simulation/data/bls_oews_national.json"
+  ],
+  "inputs": {
+    "simulation/bounded/__init__.py": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "simulation/bounded/composition.py": "c0a24ab89d49f89909495f21740ff55bbcde93a26650a312c99d23264b087452",
+    "simulation/bounded/figures.py": "a97c09be3cb2d86b57de6ba58e61c134a382b82f208c1d21fb2a8033008b064a",
+    "simulation/bounded/frontier.py": "8cf01a3f4e07e49e8e010c003aa59ed80e8fbf24851fb455543193b9c242d8d7",
+    "simulation/bounded/ledger.py": "d850f4f5574d00748a29800f7811d1178db01cd90e4cf73808106a1b451fb708",
+    "simulation/bounded/signal.py": "35eb0e53124d6a10f867575f3072503deba54f6e3377d593caea38b379def7a6",
+    "simulation/bounded/wages.py": "112770d183e35d60ec5b3b4e53d532e6f7fa245296c59db416ab19af8705f597",
+    "simulation/data/bls_oews_national.json": "8173ea7f2c7804a4db76ae0dc387abcebc172700a30dda16c579fda67342d8ae",
+    "simulation/fetch_bls.py": "cdb2cbb0e747359d49aad54975de3988ff022d8648f3f6019dcdc548dc5296f1",
+    "simulation/pyproject.toml": "e1ec28cafb962c12f1046bfd32d93c5c90aa37c98fc238a4c0ccef75e9132b04",
+    "simulation/run_all.py": "645b34840441d27f45c2b44c426171ca01ef7dc757789dfd399b882d334d835e",
+    "simulation/tests/test_models.py": "2d4054945a7290ab8860fc933afbd995b45ce6b6d3fa33fc568d002eb4355275",
+    "simulation/uv.lock": "1b094ec453da2eaee28557b06fe8cf9efede25a729c470696bf756ce89a0a4cb"
+  },
+  "artifacts": {
+    "simulation/output/results.json": "7ee845edcef752e6b2924f2affa74dd598e84ea575c958687156a95aeef3247b",
+    "simulation/output/fig_signal.pdf": "f8f7ff6ae6ca838bf2e12e2e3757b1723c1498a41dcd1c21d82642a3b2b59216",
+    "simulation/output/fig_composition.pdf": "154e6a0910946e047937ad132e0deac8508d98f14398c132e7331dc7582df924"
+  }
+}

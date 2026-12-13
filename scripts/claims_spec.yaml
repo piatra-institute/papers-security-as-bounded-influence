@@ -1,0 +1,224 @@
+# Hand-written claims. scripts/build_claims.py turns each entry into a claims.yaml claim whose
+# passage runs from `start` to the end of `end` on a single manuscript line.
+# Source claims stay verified: false; depth records what the author actually read.
+claims:
+  - id: reference-monitor
+    kind: source
+    start: "James P. Anderson's planning study"
+    end: "to assure its correctness [@anderson1972]."
+    evidence:
+      citation_id: anderson1972
+      locator: "Volume II, section 3.4, page 17"
+      depth: fulltext
+      quote: "A) The reference validation mechanism must be tamper proof. B) The reference validation mechanism must always be invoked. C) The reference validation mechanism must be small enough to be subject to analysis and tests to assure that it is correct."
+      verified: false
+      verification_note: Read the NIST-hosted scan of Volume II of ESD-TR-73-51 (text extracted from the PDF); the three conditions appear as quoted. Volume I was not inspected.
+  - id: saltzer-principles
+    kind: source
+    start: "Saltzer and Schroeder gave the field its design vocabulary"
+    end: "in a shared system very difficult, perhaps impossible."
+    evidence:
+      citation_id: saltzer1975
+      locator: "Section I-A3 (design principles); section II-C (confinement), MIT HTML edition"
+      depth: fulltext
+      quote: "As is apparent, these principles do not represent absolute rules--they serve best as warnings. If some part of a design violates a principle, the violation is a symptom of potential trouble"
+      verified: false
+      verification_note: Read the MIT HTML edition (all sections joined). The eight principles are listed in section I-A3. Section II-C states that complete confinement of a program in a shared system is very difficult, or perhaps impossible, to accomplish.
+  - id: multics-evaluation
+    kind: source
+    start: "Karger and Schell, working for the Air Force, penetrated Multics"
+    end: "a base from which a certifiably secure system could be developed."
+    evidence:
+      citation_id: karger1974
+      locator: "Report documentation page, abstract (block 20); section 3.4.5 on trap door insertion"
+      depth: fulltext
+      quote: "Multics as implemented today, can be used in a benign Secret/Top Secret environment. In addition, Multics forms a base from which a certifiably secure open use multi-level system can be developed."
+      verified: false
+      verification_note: Read the OCR text of the NIST-hosted scan of ESD-TR-74-193 Vol. II; the abstract states that Multics is not certifiably secure for open multilevel use and that its design principles are significantly better than contemporary systems. Quote corrected for OCR errors (f for l).
+  - id: karger-retrospective
+    kind: source
+    start: "Their retrospective of 2002 states"
+    end: "largely ignore these demonstrated technologies\" [@karger2002]."
+    evidence:
+      citation_id: karger2002
+      locator: "Section 6.2, Technical Solutions (ACSAC conference version)"
+      depth: fulltext
+      quote: "Unfortunately, the mainstream products of major vendors largely ignore these demonstrated technologies. In their defense most of the vendors would claim that the marketplace is not prepared to pay for a high assurance of security."
+      verified: false
+      verification_note: Read the ACSAC 2002 PDF hosted by acsac.org; the passage is in section 6.2.
+  - id: lampson-bill
+    kind: source
+    start: "Lampson had already defined the harder problem."
+    end: "Time used and the state of shared resources are others."
+    evidence:
+      citation_id: lampson1973
+      locator: "Example 4 and the following paragraph (Microsoft Research reprint)"
+      depth: fulltext
+      quote: "More subtly, the information may be encoded in the bill rendered for the service, since its owner must get a copy. If the form of bills is suitably restricted, the amount of information which can be transmitted in this way can be reduced to a few bits or tens of bits. Reducing it to zero, however, requires more far-reaching measures."
+      verified: false
+      verification_note: Read the author-hosted reprint of the CACM note; the bill example and the time-used channel are in the list of leak paths.
+  - id: tcsec-covert-guideline
+    kind: source
+    start: "Their guideline on covert channels makes the limits explicit."
+    end: "because the authors judged it impractical on shared systems."
+    evidence:
+      citation_id: tcsec1985
+      locator: "Part II, section 8.0, A Guideline on Covert Channels"
+      depth: fulltext
+      quote: "A covert channel bandwidth that exceeds a rate of one hundred (100) bits per second is considered \"high\" because 100 bits per second is the approximate rate at which many computer terminals are run."
+      verified: false
+      verification_note: Read the NIST-hosted text of DoD 5200.28-STD. Section 8.0 also accepts channels below one bit per second in most environments and asks for auditing of channels that may exceed one bit in ten seconds; "impractical" paraphrases its statement that eliminating all channels of one or more bits per second may be impractical.
+  - id: vax-cancellation
+    kind: source
+    start: "By 1989 the system was on track"
+    end: "would have required significant research."
+    evidence:
+      citation_id: lipner2012
+      locator: "Section Cancellation, page 33; opening section, page 26"
+      depth: fulltext
+      quote: "By 1989, the system was on track to complete evaluation and sufficiently polished to enter a field (beta) test with customers."
+      verified: false
+      verification_note: Read the published article (author-hosted PDF). The cancellation in February 1990 for business reasons is on page 26; the business case, customer interest and the demand for workstations, networking and GUIs are on page 33.
+  - id: vax-export
+    kind: source
+    start: "The 1990 paper already called the kernel a research effort"
+    end: "could seriously reduce the market for such a system."
+    evidence:
+      citation_id: karger1990
+      locator: "Abstract column, page 2; section 9 Conclusions, page 17"
+      depth: fulltext
+      quote: "Furthermore, the export controls imposed on A1 systems can seriously reduce the potential market for a system, making it difficult to recover the costs in achieving the A1 rating."
+      verified: false
+      verification_note: Read a course-hosted scan of the 1990 paper with a poor OCR layer; OCR errors corrected in the quote. The 1991 retrospective was not available and is cited only for its existence.
+  - id: schell-neglect
+    kind: source
+    start: "Schell put the resulting diagnosis bluntly in 2001"
+    end: "around the middle of the previous decade [@schell2001]."
+    evidence:
+      citation_id: schell2001
+      locator: "Abstract and section 1"
+      depth: fulltext
+      quote: "In summary, the state of science in computer and network security is strong, but it suffers unconscionable neglect."
+      verified: false
+      verification_note: Read the ACSAC 2001 PDF hosted by acsac.org; section 1 says the ability to achieve verified protection in fielded computers and networks peaked near the mid nineties.
+  - id: sel4-assumptions
+    kind: source
+    start: "The machine-checked proof of information-flow security for the seL4 kernel"
+    end: "leaves timing channels outside its scope [@murray2013]."
+    evidence:
+      citation_id: murray2013
+      locator: "Abstract; discussion of covert channels"
+      depth: fulltext
+      quote: "We assume correctness of compiler, assembly code, hardware, and boot code. We prove everything else."
+      verified: false
+      verification_note: Read the author copy; the abstract lists the assumptions and the text states that timing channels are not in the scope of the proof.
+  - id: orange-book-decline
+    kind: source
+    start: "Lipner's history of the evaluation criteria records the wider retreat"
+    end: "until the criteria were supplanted [@lipner2015]."
+    evidence:
+      citation_id: lipner2015
+      locator: Abstract
+      depth: abstract
+      verified: false
+      verification_note: Only the registry abstract was read; it states that the evaluation process was time-consuming and costly, emphasised features not valued by customers, that vendor commitment waned and that the criteria were supplanted by the Common Criteria.
+  - id: johnny
+    kind: source
+    start: "Whitten and Tygar gave test participants 90 minutes"
+    end: "the majority were unable to do so [@whitten1999]."
+    evidence:
+      citation_id: whitten1999
+      locator: Abstract
+      depth: fulltext
+      quote: "our test participants were given 90 minutes in which to sign and encrypt a message using PGP 5.0, the majority of them were unable to do so successfully"
+      verified: false
+      verification_note: Read the USENIX PDF; the quoted result is stated in the abstract and developed in the user test section.
+  - id: anderson-incentives
+    kind: source
+    start: "Anderson argued that much information insecurity"
+    end: "\"we'll ship it on Tuesday and get it right by version 3\"."
+    evidence:
+      citation_id: anderson2001
+      locator: "Abstract; section 1 (bank example); section 2, Network Externalities"
+      depth: fulltext
+      quote: "The huge first-mover advantages that can arise in economic systems with strong positive feedback are the origin of the so-called \"Microsoft philosophy\" of 'we'll ship it on Tuesday and get it right by version 3'."
+      verified: false
+      verification_note: Read the author PDF. The bank burden-of-proof example is in section 1 and the vocabulary list in the abstract.
+  - id: karger-customers
+    kind: source
+    start: "Karger and Schell report the same deadlock from the inside"
+    end: "giving them that choice [@karger2002]."
+    evidence:
+      citation_id: karger2002
+      locator: "Section 6.2, Technical Solutions"
+      depth: fulltext
+      quote: "And customers have said they have never been offered mainstream commercial products that give them such a choice, so they are left with several ineffective solutions"
+      verified: false
+      verification_note: Read the ACSAC 2002 PDF; same passage as the vendors' claim.
+  - id: drone-coupling
+    kind: source
+    start: "Hoang and colleagues built a drone"
+    end: "cycles of flying, landing, recharging and take-off."
+    evidence:
+      citation_id: hoang2024
+      locator: "Abstract; section IV"
+      depth: fulltext
+      quote: "A passively actuated gripping mechanism grasps the powerline cable during landing after which a control circuit regulates the magnetic field inside a split-core current transformer to provide sufficient holding force as well as battery recharging."
+      verified: false
+      verification_note: Read arXiv version 1 (2403.06533v1), not the IEEE version of record. The test line carried currents up to about 300 A at low voltage; charging power was about 50 W at that current.
+  - id: levin-free-lunch
+    kind: source
+    start: "Levin uses the phrase \"free lunch\""
+    end: "derive their being from something other than the facts of physics."
+    evidence:
+      citation_id: levin2026
+      locator: "Section 5.1, If Evolution Is Exploiting Free Lunches, So Should Engineers; section 4.2"
+      depth: fulltext
+      quote: "with the right kind of pointer (or interface, or receiver) in physical space, one gets more out than one put in (in terms of effort of design, selection, or learning)."
+      verified: false
+      verification_note: Read the MDPI HTML full text. The quote is the clause that follows the phrase free lunch in section 5.1. Section 4.2 describes free lunches as competencies that did not incur the expected cost of specific design or evolution.
+  - id: definition-bounded-influence
+    kind: definition
+    start: "A definition has to say what is bounded, for whom and under what conditions."
+    end: "the following bounds hold over $T$:"
+    rationale: Working definition of the paper; the four bounds are listed in the bullets that follow. Each component restates known notions (access control, resource principals, noninterference, availability); the contribution is the common quantifier over coalitions and horizon.
+  - id: tv-reading
+    kind: definition
+    start: "Total variation has a direct operational reading."
+    end: "I call that case perfect privacy below."
+    rationale: Standard fact that the optimal success probability of a binary test with equal priors is (1+TV)/2.
+  - id: three-senses
+    kind: interpretation
+    start: "The proposal that every operation should cost something addresses the second sense directly."
+    end: "and the following model shows how such a bound erodes."
+    rationale: Interpretive claim linking the free-lunch distinction to what metering can and cannot bound; supported by the ledger (transferred expense) and accumulation (incidental observation) results.
+  - id: ledger-assumptions
+    kind: assumption
+    start: "Coverage follows from conservation together with enforcement assumptions"
+    end: "so $A \\le U + H + Q + X = B - F$."
+    rationale: Enforcement assumptions under which the coverage invariant follows; the exhaustive search checks the model, not an implementation.
+  - id: proposition-1
+    kind: definition
+    start: "**Proposition 1.** Full service with perfect privacy is possible"
+    end: "intersections of the classes of its parts."
+    rationale: Proved in the text (common support at zero distance; constructive converse). Checked computationally for all 1,023 six-machine families and all eight-machine families of up to three reports.
+  - id: proposition-2
+    kind: definition
+    start: "**Proposition 2.** For a nonempty family of balanced splits"
+    end: "every pair lies on opposite sides of every split."
+    rationale: Proved in the text from Koenig's theorem; the three computational methods agree on every family checked.
+  - id: novelty-statement
+    kind: interpretation
+    start: "The reduction of full private service to a transversal number"
+    end: "I have not found either stated in the literature inspected for this paper."
+    rationale: Novelty is claimed only relative to the literature listed in sources.md; the phenomenon itself is attributed to prior work.
+  - id: verdict
+    kind: interpretation
+    start: "The verdict separates a defensible thesis from an overstatement."
+    end: "through accounting and through the composition of separately acceptable parts."
+    rationale: Summary judgment drawn from the source claims and the wage computation; it is an interpretation, not a measured result.
+  - id: pay-limits
+    kind: interpretation
+    start: "The published percentiles stop at the 90th"
+    end: "while the hypothesis concerns the whole period since the 1980s."
+    rationale: Limits of the OEWS cross-section for testing the pay claim; percentiles above the 90th are not among the published data types fetched.
